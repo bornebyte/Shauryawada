@@ -1,203 +1,1089 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>Shauryawada: book it, pre-order it, bite it</title>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
-<style>
-:root{--bg:#FFF3E0;--card:#fff;--ink:#3b2230;--tom:#FF5A3C;--mus:#FFC53D;--mint:#7BD8A4;--pink:#FFB3C7;--mut:#8a6f78;--dk:#3b2230;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#2a1a22;--card:#3a2430;--ink:#FFF3E0;--mut:#c9aab4}}
-*{box-sizing:border-box}html,body{margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.45 Nunito,system-ui,sans-serif}
-h1,h2,h3,.logo,.b,.pill{font-family:Fredoka,Nunito,sans-serif}h1{font-size:clamp(34px,6vw,60px);line-height:1.05;margin:10px 0}h2{font-size:30px;margin:0 0 14px}h3{margin:0 0 8px;font-size:19px}
-.card{background:var(--card);border:3px solid var(--ink);border-radius:20px;box-shadow:5px 5px 0 var(--ink);padding:14px}
-.b{border:3px solid var(--ink);background:var(--mus);color:var(--dk);border-radius:14px;padding:7px 14px;font-weight:600;font-size:15px;box-shadow:3px 3px 0 var(--ink);cursor:pointer;transition:transform .1s,box-shadow .1s}.b:hover{transform:translate(-1px,-2px) rotate(-1deg)}.b:active{transform:translate(3px,3px);box-shadow:0 0 0 var(--ink)}
-.b.t{background:var(--tom);color:#fff}.b.m{background:var(--mint)}.b.w{background:var(--card);color:var(--ink)}.b.big{padding:12px 22px;font-size:18px}.b.s{padding:3px 9px;font-size:13px;box-shadow:2px 2px 0 var(--ink)}.b:disabled{opacity:.5;cursor:not-allowed}
-input,select,textarea{font:inherit;color:var(--ink);background:var(--card);border:3px solid var(--ink);border-radius:12px;padding:7px 10px;max-width:100%}
-:focus-visible{outline:3px dashed var(--tom);outline-offset:2px}
-.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.sp{justify-content:space-between}.mut{color:var(--mut);font-size:14px}.g{display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}.g3{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
-.pill,.tag{display:inline-block;border:2px solid var(--ink);border-radius:99px;padding:1px 10px;font-size:13px;font-weight:600;background:var(--pink);color:var(--dk)}.tag.g1{background:var(--mint)}.tag.r{background:var(--tom);color:#fff}.tag.y{background:var(--mus)}
-.chip{border:2px solid var(--ink);border-radius:99px;padding:3px 12px;cursor:pointer;background:var(--card);font-weight:600;user-select:none}.chip.on{background:var(--tom);color:#fff}
-.lt{display:flex;gap:12px;align-items:center;padding:12px 4vw;position:sticky;top:0;background:var(--bg);z-index:5;border-bottom:3px solid var(--ink)}.lt nav{flex:1;display:flex;gap:18px;justify-content:center}.lt a{color:var(--ink);font-weight:700;text-decoration:none}
-.logo{font-size:22px;font-weight:700}.logo b{color:var(--tom)}
-.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:20px;align-items:center;padding:40px 4vw;max-width:1180px;margin:auto}
-.plate{position:relative;aspect-ratio:1;max-width:420px;width:100%;justify-self:center}.disc{position:absolute;inset:12%;border-radius:50%;background:radial-gradient(circle,#fff 0 55%,var(--mus) 56%);border:4px solid var(--ink);display:grid;place-items:center;font-size:clamp(80px,14vw,150px);box-shadow:8px 8px 0 var(--ink);animation:wob 5s ease-in-out infinite}
-.orb{position:absolute;font-size:44px;animation:fl 4s ease-in-out infinite}.o0{top:2%;left:10%}.o1{top:8%;right:4%;animation-delay:.5s}.o2{bottom:6%;left:2%;animation-delay:1s}.o3{bottom:2%;right:12%;animation-delay:1.5s}.o4{top:44%;left:-4%;animation-delay:2s}.o5{top:42%;right:-4%;animation-delay:2.5s}
-.mq{overflow:hidden;border-block:3px solid var(--ink);background:var(--mus);color:var(--dk);font:700 22px Fredoka}.mq div{display:flex;gap:40px;width:max-content;padding:10px 0;animation:mq 28s linear infinite}
-.sec{max-width:1180px;margin:auto;padding:46px 4vw}.rv{opacity:0;transform:translateY(24px);transition:.6s}.rv.in{opacity:1;transform:none}
-.fc:hover{transform:rotate(-1.5deg) scale(1.02)}.fc{transition:transform .2s}.em{font-size:44px;display:inline-block}.fc:hover .em{animation:bob .6s}
-.cta{background:var(--tom);color:#fff;text-align:center;border-block:3px solid var(--ink);padding:50px 4vw}
-.auth{min-height:100vh;display:grid;place-items:center;padding:16px;position:relative;overflow:hidden}.authc{width:min(440px,100%);position:relative;z-index:1}.ad{position:absolute;font-size:70px;opacity:.5}
-.shake{animation:shake .4s}.load{min-height:100vh;display:grid;place-items:center;text-align:center;font:700 22px Fredoka}.pot{font-size:90px;animation:bob 1s infinite}
-.shell{display:grid;grid-template-columns:230px 1fr;min-height:100vh}aside{padding:14px;border-right:3px solid var(--ink);background:var(--card);position:sticky;top:0;height:100vh;overflow:auto}aside .b{display:flex;gap:8px;width:100%;margin-bottom:8px;text-align:left;box-shadow:none}aside .b.on{background:var(--tom);color:#fff}
-.main{padding:16px 20px 90px;min-width:0}.top{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
-.kpi{background:var(--card);border:3px solid var(--ink);border-radius:18px;padding:12px;box-shadow:4px 4px 0 var(--ink)}.kpi b{font:700 28px Fredoka;display:block}.ke{font-size:26px}
-.enter .card,.enter .kpi{animation:pop .45s both}.enter .card:nth-child(2),.enter .kpi:nth-child(2){animation-delay:.06s}.enter .card:nth-child(3),.enter .kpi:nth-child(3){animation-delay:.12s}.enter .card:nth-child(4),.enter .kpi:nth-child(4){animation-delay:.18s}
-.tw{overflow-x:auto}table{border-collapse:collapse;width:100%}td,th{padding:6px 8px;border-bottom:2px dashed var(--line,#d9c3b0);text-align:left;font-size:14px;vertical-align:middle}
-.tile{height:92px;border-radius:14px;border:3px solid var(--ink);display:grid;place-items:center;font-size:52px;margin-bottom:8px;background:linear-gradient(135deg,var(--mus),var(--pink));transition:transform .2s}.card:hover .tile{transform:scale(1.04) rotate(-2deg)}.tile.v{background:linear-gradient(135deg,var(--mint),var(--mus))}
-.veg{display:inline-block;width:13px;height:13px;border:2px solid #2e8b57;border-radius:3px;position:relative;margin-right:5px}.veg:after{content:"";position:absolute;inset:2px;border-radius:50%;background:#2e8b57}.veg.n{border-color:#c0392b}.veg.n:after{background:#c0392b}
-.tb{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:12px}.tt{border:3px solid var(--ink);border-radius:18px;padding:10px;text-align:center;background:var(--card)}.tt .em{font-size:36px}.tt.Busy{background:var(--mus);color:var(--dk)}.tt.Reserved{background:var(--pink);color:var(--dk)}.tt.Cleaning{background:#bfe3ff;color:var(--dk)}.tt.Bill{background:var(--mint);color:var(--dk)}
-.bar{height:16px;border-radius:9px;border:2px solid var(--ink);background:var(--tom);transform-origin:left;animation:grow .8s both}.bw{display:grid;grid-template-columns:120px 1fr 40px;gap:8px;align-items:center;font-size:14px;margin:5px 0}
-.track{display:flex;justify-content:space-between;margin:10px 0;position:relative}.track:before{content:"";position:absolute;left:5%;right:5%;top:20px;height:5px;background:var(--ink);opacity:.2;border-radius:3px}.stp{text-align:center;font-size:12px;position:relative;width:20%}.stp i{display:grid;place-items:center;font-style:normal;font-size:22px;width:42px;height:42px;margin:0 auto 2px;border:3px solid var(--ink);border-radius:50%;background:var(--card)}.stp.d i{background:var(--mint)}.stp.c i{background:var(--mus);animation:bob 1s infinite}
-.ki{border-left:8px solid var(--mus);margin-bottom:10px}.ki.late{border-left-color:var(--tom)}.ki.rush{border-left-color:var(--tom);animation:pulse 1.6s infinite}
-.drawer{position:fixed;right:0;top:0;bottom:0;width:min(400px,100%);background:var(--bg);border-left:3px solid var(--ink);padding:16px;overflow:auto;z-index:20;animation:sl .3s}.fab{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:15;font-size:18px}
-.bump{animation:bob .5s}.wheel{width:230px;height:230px;border-radius:50%;border:4px solid var(--ink);margin:10px auto;background:conic-gradient(var(--tom) 0 60deg,var(--mus) 0 120deg,var(--mint) 0 180deg,var(--pink) 0 240deg,#bfe3ff 0 300deg,#fff 0 360deg);transition:transform 3s cubic-bezier(.1,.7,.1,1);position:relative}.wp{text-align:center;font-size:30px;margin-bottom:-18px;position:relative;z-index:2}
-.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--ink);color:var(--bg);padding:10px 18px;border-radius:99px;z-index:50;font-weight:700;animation:pop .3s}.cf{position:fixed;top:-30px;font-size:28px;z-index:60;pointer-events:none;animation:cf 1.8s ease-in forwards}
-.spark{width:100%;max-width:520px}.spark polyline{stroke-dasharray:900;stroke-dashoffset:900;animation:dr 1.4s forwards}.don{width:120px;height:120px;border-radius:50%;border:3px solid var(--ink);display:grid;place-items:center;font:700 22px Fredoka}
-.q svg{width:150px;height:150px;background:#fff;border:3px solid var(--ink);border-radius:12px;padding:6px}
-.branch-card{display:flex;flex-direction:column;gap:8px}.branch-card .b{align-self:flex-start}.branch-card.selected{outline:4px solid var(--mint)}
-@keyframes fl{50%{transform:translateY(-16px) rotate(8deg)}}@keyframes wob{50%{transform:rotate(4deg) scale(1.03)}}@keyframes mq{to{transform:translateX(-50%)}}@keyframes bob{50%{transform:translateY(-8px) scale(1.1)}}@keyframes pop{from{opacity:0;transform:scale(.9) translateY(10px)}}@keyframes shake{25%{transform:translateX(-8px)}75%{transform:translateX(8px)}}@keyframes grow{from{transform:scaleX(0)}}@keyframes dr{to{stroke-dashoffset:0}}@keyframes sl{from{transform:translateX(100%)}}@keyframes cf{to{transform:translateY(105vh) rotate(540deg)}}@keyframes pulse{50%{box-shadow:0 0 0 6px rgba(255,90,60,.35)}}
-@media(max-width:820px){.hero{grid-template-columns:1fr}.lt nav{display:none}.shell{grid-template-columns:1fr}aside{position:static;height:auto;display:flex;gap:6px;overflow-x:auto;border-right:0;border-bottom:3px solid var(--ink)}aside .b{width:auto;white-space:nowrap;margin:0}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-</style></head><body><div id="app"></div><div id="ts"></div>
-<script>
-const $=s=>document.querySelector(s),rs=n=>'₹'+Math.round(n).toLocaleString('en-IN'),pad=n=>String(n).padStart(2,'0'),now=()=>{const d=new Date();return pad(d.getHours())+':'+pad(d.getMinutes())},esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])),val=i=>($('#'+i)||{}).value||'',uid=()=>Array.from(crypto.getRandomValues(new Uint8Array(8)),b=>b.toString(36).padStart(2,'0')).join('').toUpperCase().slice(0,12);
-const MEN=[['m1','🍖','Mutton Raan','Signature',0,1850,90,'Slow-roasted leg in wada masala'],['m2','🍗','Chicken Raan','Signature',0,1250,75,'Marinated, slow-cooked, fall-off-the-bone'],['m3','🥘','Mutton Kharda','Mutton',0,540,25,'Fiery green-chilli mutton'],['m4','🍛','Mutton Masala','Mutton',0,560,30,'Rich and rustic, made for bhakri'],['m5','🍱','Gavakadchi Thali','Thali',0,480,20,'Village-style chicken thali'],['m6','🍱','Mutton Thali','Thali',0,620,25,'Mutton, rice, bhakri, solkadhi'],['m7','🥗','Veg Thali','Thali',1,320,15,'Seasonal sabzi, dal, bhakri, sweet'],['m8','🧀','Paneer Butter Masala','Veg',1,320,20,'Creamy tomato gravy'],['m9','🍚','Chicken Biryani','Biryani',0,380,30,'Layered, fragrant, dum-cooked'],['m10','🫓','Jowar Bhakri','Breads',1,40,8,'Hand-patted, hot off the tawa'],['m11','🥤','Solkadhi','Drinks',1,70,3,'Kokum and coconut cooler'],['m12','🍮','Shrikhand','Sweets',1,90,3,'Saffron cardamom hung curd']].map(a=>({id:a[0],e:a[1],n:a[2],cat:a[3],v:a[4],p:a[5],pr:a[6],d:a[7],av:1,rt:(4+(a[5]*7%10)/10).toFixed(1),sold:10+a[5]%23}));
-const ROLES={cust:['Customer','🧁','Order, book and earn treats'],chef:['Chef','👨‍🍳','Run the kitchen board'],staff:['Staff','🛎️','Floor, tables and billing'],admin:['Admin','👑','Run the whole restaurant']};
-const BRANCHES=[
-{id:'handewadi',name:'Handewadi',city:'Pune',address:'Handewadi, Pune, Maharashtra',phone:'+91 90000 10001',hours:'11:00 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:72,parking:'Available',status:'Open'},
-{id:'wagholi',name:'Wagholi',city:'Pune',address:'Wagholi, Pune, Maharashtra',phone:'+91 90000 10002',hours:'11:00 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:64,parking:'Available',status:'Open'},
-{id:'bhosari',name:'Bhosari',city:'Pune',address:'Bhosari, Pune, Maharashtra',phone:'+91 90000 10003',hours:'11:00 AM – 10:30 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:58,parking:'Limited',status:'Open'},
-{id:'hinjawadi',name:'Hinjawadi',city:'Pune',address:'Hinjawadi, Pune, Maharashtra',phone:'+91 90000 10004',hours:'11:30 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:84,parking:'Available',status:'Open'},
-{id:'kharadi',name:'Kharadi',city:'Pune',address:'Kharadi, Pune, Maharashtra',phone:'+91 90000 10005',hours:'11:00 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:68,parking:'Available',status:'Open'},
-{id:'baner',name:'Baner',city:'Pune',address:'Baner, Pune, Maharashtra',phone:'+91 90000 10006',hours:'11:00 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:76,parking:'Limited',status:'Open'},
-{id:'hadapsar',name:'Hadapsar',city:'Pune',address:'Hadapsar, Pune, Maharashtra',phone:'+91 90000 10007',hours:'11:00 AM – 10:30 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:60,parking:'Available',status:'Open'},
-{id:'kothrud',name:'Kothrud',city:'Pune',address:'Kothrud, Pune, Maharashtra',phone:'+91 90000 10008',hours:'11:00 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:56,parking:'Limited',status:'Open'},
-{id:'wakad',name:'Wakad',city:'Pune',address:'Wakad, Pune, Maharashtra',phone:'+91 90000 10009',hours:'11:00 AM – 11:00 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:70,parking:'Available',status:'Open'},
-{id:'kondhwa',name:'Kondhwa',city:'Pune',address:'Kondhwa, Pune, Maharashtra',phone:'+91 90000 10010',hours:'11:00 AM – 10:30 PM',cuisine:'Maharashtrian · Non-veg & Veg',capacity:52,parking:'Available',status:'Open'}
-];
-const branch=id=>BRANCHES.find(b=>b.id==id)||BRANCHES[0];
-const NAV={cust:[['branches','📍','Find a branch'],['home','🏠','Home'],['menu','🍽️','Menu'],['reserve','📅','Reserve'],['orders','🛵','My orders'],['table','🪑','Table and bill'],['rewards','🎁','Rewards'],['favs','💖','Favourites'],['reviews','⭐','Reviews'],['profile','🙂','Profile']],chef:[['board','🔥','Order board'],['prep','📝','Prep list'],['stock','📦','Stock'],['specials','✨','Specials'],['stats','📈','Kitchen stats']],staff:[['floor','🗺️','Floor map'],['reqs','🔔','Requests'],['checkin','📲','Check-in'],['walkin','🚶','Walk-ins'],['take','✍️','Take order'],['serve','🍛','Serve'],['billing','💳','Billing'],['tasks','🧹','Tasks'],['shift','⏱️','Shift and tips'],['notes','📒','Handover']],admin:[['dash','📊','Overview'],['branches','🏬','Branch manager'],['book','📅','Bookings'],['menu','🍲','Menu'],['team','👥','Team'],['inv','🥬','Inventory'],['offers','🏷️','Offers'],['revs','💬','Reviews'],['crm','🧑‍🤝‍🧑','Customers'],['ana','📈','All-branch analytics'],['set','⚙️','Settings'],['audit','🧾','Audit log']]};
-const T=Date.now(),S={view:'land',role:'cust',nav:'home',name:'Foodie',branchId:'handewadi',lg:{role:'cust',tab:'in',step:0},cart:{},cartOpen:0,ot:'dine',cat:'All',q:'',vo:0,sort:'pop',fav:['m1','m6'],myTb:null,myRes:null,
-tables:[2,2,4,4,4,6,6,8,2,4].map((c,i)=>({id:'T'+(i+1),cap:c,st:['T1','T3','T5'].includes('T'+(i+1))?'Busy':i==6?'Reserved':i==8?'Cleaning':'Free'})),
-orders:[{id:101,branchId:'handewadi',tb:'T3',who:'Guest',items:[{id:'m6',q:2},{id:'m10',q:4}],st:'Preparing',t:T-14*6e4},{id:102,branchId:'handewadi',tb:'T5',who:'Guest',items:[{id:'m2',q:1},{id:'m9',q:1}],st:'New',t:T-3*6e4,rush:1,note:'Peanut allergy at this table'},{id:103,branchId:'handewadi',tb:'T1',who:'Guest',items:[{id:'m7',q:2}],st:'Ready',t:T-22*6e4}],on:104,
-res:[{id:'R1',branchId:'handewadi',who:'Patil family',slot:'13:00',g:5,seat:'Family',st:'Booked',tok:'PATIL1'},{id:'R2',branchId:'handewadi',who:'Sneha K',slot:'13:30',g:2,seat:'Indoor',st:'Booked',tok:'SNEHA2'},{id:'R3',branchId:'handewadi',who:'Rohit M',slot:'20:00',g:8,seat:'Group',st:'Booked',tok:'ROHIT3'}],rn:4,
-reqs:[{id:1,tb:'T3',r:'Water',done:0},{id:2,tb:'T1',r:'Call waiter',done:0}],wl:[{n:'Kulkarni',g:4}],pays:[],logs:['09:00  Day started'],nt:[],
-inv:[['Mutton',18,'kg',10],['Chicken',22,'kg',12],['Jowar flour',6,'kg',10],['Paneer',9,'kg',5],['Basmati rice',40,'kg',15],['Kokum',2,'kg',3]],
-staff:[{n:'Sachin',r:'Head chef',sh:'11:00-20:00',in:1},{n:'Meena',r:'Waiter',sh:'11:00-19:00',in:1},{n:'Aarav',r:'Reception',sh:'10:00-18:00',in:1},{n:'Vikas',r:'Waiter',sh:'15:00-23:00',in:0}],
-cp:[{c:'WADA20',d:'20% off bills above ₹999',t:'p',v:20,min:999,on:1},{c:'FAM100',d:'₹100 off bills above ₹600',t:'f',v:100,min:600,on:1}],
-rv:[{n:'Anita',s:5,m:'The Raan melted in our mouths!',r:'',hide:0},{n:'Dev',s:4,m:'Loved the pre-order, zero waiting.',r:'Thanks Dev, see you soon!',hide:0}],
-cust:[['Anita R',9,8200],['Dev P',5,4100],['Sneha K',3,2300],['Rohit M',2,5200]],pts:240,spins:1,rot:0,cpn:null,redeem:0,tip:0,split:1,
-tasks:[['Wipe all tables',0],['Refill water jugs',0],['Check washrooms',0],['Fold napkins',0]],chk:[['Marinate Raan overnight',1],['Prep onion masala',0],['Dough for bhakri',0],['Chop herbs',0]],notes:[{t:'08:55',m:'Tandoor gas cylinder replaced.'}],
-sh:{in:0,since:0,tips:[],brk:0},spec:null,set:{gst:5,adv:50,grace:15},rev7:[18400,22100,19800,25400,31200,38900,27300],ing:{},stars:5,tags:[],anim:1,bump:0,busy:0,rc:null,prof:{phone:'98765 43210',diet:'Non-veg',allergy:'None'},lastRes:{g:2,slot:null,seat:'Indoor',occ:''}};
-S.tablesByBranch=Object.fromEntries(BRANCHES.map(b=>[b.id,b.id=='handewadi'?S.tables:S.tables.map(t=>({...t,st:'Free'}))]));
-const branchTables=()=>S.tablesByBranch[S.branchId]||(S.tablesByBranch[S.branchId]=[]);
-const DEMO_METRICS={handewadi:{revenue:1284000,orders:842,bookings:196,rating:4.7},wagholi:{revenue:1162500,orders:768,bookings:174,rating:4.6},bhosari:{revenue:972800,orders:654,bookings:142,rating:4.5},hinjawadi:{revenue:1496000,orders:923,bookings:213,rating:4.8},kharadi:{revenue:1374000,orders:875,bookings:205,rating:4.6},baner:{revenue:1328500,orders:831,bookings:188,rating:4.7},hadapsar:{revenue:1042500,orders:710,bookings:163,rating:4.5},kothrud:{revenue:918400,orders:621,bookings:139,rating:4.4},wakad:{revenue:1217500,orders:792,bookings:181,rating:4.6},kondhwa:{revenue:864200,orders:588,bookings:127,rating:4.4}};
-const branchMetrics=b=>{const d=DEMO_METRICS[b.id]||{revenue:740000,orders:480,bookings:105,rating:4.5},orders=S.orders.filter(o=>o.branchId==b.id).length,bookings=S.res.filter(r=>r.branchId==b.id).length,revenue=S.pays.filter(p=>p.branchId==b.id).reduce((n,p)=>n+p.amt,0);return{revenue:d.revenue+revenue,orders:d.orders+orders,bookings:d.bookings+bookings,rating:d.rating}};
-const allBranchMetrics=()=>BRANCHES.reduce((a,b)=>{const m=branchMetrics(b);a.revenue+=m.revenue;a.orders+=m.orders;a.bookings+=m.bookings;return a},{revenue:0,orders:0,bookings:0});
-const nt=(to,m)=>S.nt.unshift({to,m:now()+'  '+m}),lg=m=>S.logs.unshift(now()+'  '+m),toast=m=>{$('#ts').innerHTML=`<div class="toast" role="status">${m}</div>`;clearTimeout(toast.h);toast.h=setTimeout(()=>$('#ts').innerHTML='',2400)};
-const mi=id=>S.menu.find(m=>m.id==id),tbl=id=>branchTables().find(t=>t.id==id),osub=o=>o.items.reduce((a,i)=>a+mi(i.id).p*i.q,0),cart=()=>Object.entries(S.cart).filter(([,v])=>v.q>0).map(([id,v])=>({id,q:v.q,sp:v.sp||''})),mine=()=>S.orders.filter(o=>o.who=='me'),unpaid=tb=>S.orders.filter(o=>(o.branchId||'handewadi')==S.branchId&&o.tb==tb&&!o.paid&&o.st!='Cancelled');
-S.menu=MEN;
-const boom=()=>{for(let i=0;i<26;i++){const e=document.createElement('span');e.className='cf';e.textContent=['🎉','🍕','✨','🍰','🌶️','💖'][i%6];e.style.left=Math.random()*100+'vw';e.style.animationDelay=Math.random()*.5+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),2600)}};
-const K=(l,v,e)=>`<div class="kpi"><span class="ke">${e}</span><div class="mut">${l}</div><b>${v}</b></div>`,C=(t,b,x='')=>`<section class="card ${x}"><h3>${t}</h3>${b}</section>`;
-const TB=(h,r)=>`<div class="tw"><table><tr>${h.map(x=>`<th>${x}</th>`).join('')}</tr>${r.map(c=>`<tr>${c.map(x=>`<td>${x}</td>`).join('')}</tr>`).join('')||`<tr><td colspan="${h.length}" class="mut">Nothing here yet</td></tr>`}</table></div>`;
-const BR=l=>{const m=Math.max(1,...l.map(x=>x[1]));return l.map(([n,v])=>`<div class="bw"><span>${n}</span><div class="bar" style="width:${v/m*100}%"></div><b>${v}</b></div>`).join('')};
-const SP=a=>{const w=420,h=140,m=Math.max(...a)*1.1,p=a.map((v,i)=>[i*w/(a.length-1),h-v/m*h]);return`<svg viewBox="0 0 ${w} ${h+20}" class="spark" role="img" aria-label="Revenue trend"><polyline fill="none" stroke="var(--tom)" stroke-width="5" stroke-linejoin="round" points="${p.map(q=>q.join(',')).join(' ')}"/>${p.map(q=>`<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="var(--mus)" stroke="var(--ink)" stroke-width="2.5"/>`).join('')}</svg>`};
-function qr(tok){let h=0;for(const c of tok)h=(h*31+c.charCodeAt(0))>>>0;const r=()=>(h^=h<<13,h^=h>>>17,h^=h<<5,(h>>>0)%100);let s='';for(let y=0;y<21;y++)for(let x=0;x<21;x++){const f=(x<7&&y<7)||(x>13&&y<7)||(x<7&&y>13);let on;if(f){const a=x>13?x-14:x,b=y>13?y-14:y;on=a==0||a==6||b==0||b==6||(a>1&&a<5&&b>1&&b<5)}else on=r()<48;if(on)s+=`<rect x="${x}" y="${y}" width="1" height="1"/>`}return`<svg viewBox="-1 -1 23 23" aria-label="Demo QR ${tok}"><g fill="#3b2230">${s}</g></svg>`}
-const fmm=m=>{m=((m%1440)+1440)%1440;return pad(Math.floor(m/60))+':'+pad(m%60)},again=id=>{const o=S.orders.find(x=>x.id==id);if(!o)return;if(o.branchId&&o.branchId!=S.branchId&&!switchCustomerBranch(o.branchId))return;o.items.forEach(i=>S.cart[i.id]={q:i.q});S.cartOpen=1;rd()};
-const go=n=>{S.nav=n;S.anim=1;S.cartOpen=0;rd()};
-/* ---------- landing ---------- */
-function land(){const D=MEN.slice(0,6);return`<header class="lt"><div class="logo">🍖 Shaurya<b>wada</b></div><nav><a href="#how">How it works</a><a href="#dishes">Dishes</a><a href="#roles">Dashboards</a></nav><button class="b w" onclick="S.lg.tab='in';S.view='login';rd()">Log in</button><button class="b t" onclick="S.lg.tab='up';S.view='login';rd()">Sign up</button></header>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Shauryawada: book it, pre-order it, bite it</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Nunito:wght@400;700&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg: #FFF3E0;
+            --card: #fff;
+            --ink: #3b2230;
+            --tom: #FF5A3C;
+            --mus: #FFC53D;
+            --mint: #7BD8A4;
+            --pink: #FFB3C7;
+            --mut: #8a6f78;
+            --dk: #3b2230;
+            box-sizing: border-box;
+            padding-top: env(safe-area-inset-top, 0px);
+            padding-bottom: env(safe-area-inset-bottom, 0px)
+        }
+
+        @media(prefers-color-scheme:dark) {
+            :root:not([data-theme="light"]) {
+                --bg: #2a1a22;
+                --card: #3a2430;
+                --ink: #FFF3E0;
+                --mut: #c9aab4
+            }
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            margin: 0
+        }
+
+        body {
+            background: var(--bg);
+            color: var(--ink);
+            font: 16px/1.45 Nunito, system-ui, sans-serif
+        }
+
+        h1,
+        h2,
+        h3,
+        .logo,
+        .b,
+        .pill {
+            font-family: Fredoka, Nunito, sans-serif
+        }
+
+        h1 {
+            font-size: clamp(34px, 6vw, 60px);
+            line-height: 1.05;
+            margin: 10px 0
+        }
+
+        h2 {
+            font-size: 30px;
+            margin: 0 0 14px
+        }
+
+        h3 {
+            margin: 0 0 8px;
+            font-size: 19px
+        }
+
+        .card {
+            background: var(--card);
+            border: 3px solid var(--ink);
+            border-radius: 20px;
+            box-shadow: 5px 5px 0 var(--ink);
+            padding: 14px
+        }
+
+        .b {
+            border: 3px solid var(--ink);
+            background: var(--mus);
+            color: var(--dk);
+            border-radius: 14px;
+            padding: 7px 14px;
+            font-weight: 600;
+            font-size: 15px;
+            box-shadow: 3px 3px 0 var(--ink);
+            cursor: pointer;
+            transition: transform .1s, box-shadow .1s
+        }
+
+        .b:hover {
+            transform: translate(-1px, -2px) rotate(-1deg)
+        }
+
+        .b:active {
+            transform: translate(3px, 3px);
+            box-shadow: 0 0 0 var(--ink)
+        }
+
+        .b.t {
+            background: var(--tom);
+            color: #fff
+        }
+
+        .b.m {
+            background: var(--mint)
+        }
+
+        .b.w {
+            background: var(--card);
+            color: var(--ink)
+        }
+
+        .b.big {
+            padding: 12px 22px;
+            font-size: 18px
+        }
+
+        .b.s {
+            padding: 3px 9px;
+            font-size: 13px;
+            box-shadow: 2px 2px 0 var(--ink)
+        }
+
+        .b:disabled {
+            opacity: .5;
+            cursor: not-allowed
+        }
+
+        input,
+        select,
+        textarea {
+            font: inherit;
+            color: var(--ink);
+            background: var(--card);
+            border: 3px solid var(--ink);
+            border-radius: 12px;
+            padding: 7px 10px;
+            max-width: 100%
+        }
+
+        :focus-visible {
+            outline: 3px dashed var(--tom);
+            outline-offset: 2px
+        }
+
+        .row {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+            flex-wrap: wrap
+        }
+
+        .sp {
+            justify-content: space-between
+        }
+
+        .mut {
+            color: var(--mut);
+            font-size: 14px
+        }
+
+        .g {
+            display: grid;
+            gap: 14px;
+            grid-template-columns: repeat(auto-fill, minmax(230px, 1fr))
+        }
+
+        .g3 {
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr))
+        }
+
+        .pill,
+        .tag {
+            display: inline-block;
+            border: 2px solid var(--ink);
+            border-radius: 99px;
+            padding: 1px 10px;
+            font-size: 13px;
+            font-weight: 600;
+            background: var(--pink);
+            color: var(--dk)
+        }
+
+        .tag.g1 {
+            background: var(--mint)
+        }
+
+        .tag.r {
+            background: var(--tom);
+            color: #fff
+        }
+
+        .tag.y {
+            background: var(--mus)
+        }
+
+        .chip {
+            border: 2px solid var(--ink);
+            border-radius: 99px;
+            padding: 3px 12px;
+            cursor: pointer;
+            background: var(--card);
+            font-weight: 600;
+            user-select: none
+        }
+
+        .chip.on {
+            background: var(--tom);
+            color: #fff
+        }
+
+        .lt {
+            display: flex;
+            gap: 12px;
+            align-items: center;
+            padding: 12px 4vw;
+            position: sticky;
+            top: 0;
+            background: var(--bg);
+            z-index: 5;
+            border-bottom: 3px solid var(--ink)
+        }
+
+        .lt nav {
+            flex: 1;
+            display: flex;
+            gap: 18px;
+            justify-content: center
+        }
+
+        .lt a {
+            color: var(--ink);
+            font-weight: 700;
+            text-decoration: none
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: 700
+        }
+
+        .logo b {
+            color: var(--tom)
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 20px;
+            align-items: center;
+            padding: 40px 4vw;
+            max-width: 1180px;
+            margin: auto
+        }
+
+        .plate {
+            position: relative;
+            aspect-ratio: 1;
+            max-width: 420px;
+            width: 100%;
+            justify-self: center
+        }
+
+        .disc {
+            position: absolute;
+            inset: 12%;
+            border-radius: 50%;
+            background: radial-gradient(circle, #fff 0 55%, var(--mus) 56%);
+            border: 4px solid var(--ink);
+            display: grid;
+            place-items: center;
+            font-size: clamp(80px, 14vw, 150px);
+            box-shadow: 8px 8px 0 var(--ink);
+            animation: wob 5s ease-in-out infinite
+        }
+
+        .orb {
+            position: absolute;
+            font-size: 44px;
+            animation: fl 4s ease-in-out infinite
+        }
+
+        .o0 {
+            top: 2%;
+            left: 10%
+        }
+
+        .o1 {
+            top: 8%;
+            right: 4%;
+            animation-delay: .5s
+        }
+
+        .o2 {
+            bottom: 6%;
+            left: 2%;
+            animation-delay: 1s
+        }
+
+        .o3 {
+            bottom: 2%;
+            right: 12%;
+            animation-delay: 1.5s
+        }
+
+        .o4 {
+            top: 44%;
+            left: -4%;
+            animation-delay: 2s
+        }
+
+        .o5 {
+            top: 42%;
+            right: -4%;
+            animation-delay: 2.5s
+        }
+
+        .mq {
+            overflow: hidden;
+            border-block: 3px solid var(--ink);
+            background: var(--mus);
+            color: var(--dk);
+            font: 700 22px Fredoka
+        }
+
+        .mq div {
+            display: flex;
+            gap: 40px;
+            width: max-content;
+            padding: 10px 0;
+            animation: mq 28s linear infinite
+        }
+
+        .sec {
+            max-width: 1180px;
+            margin: auto;
+            padding: 46px 4vw
+        }
+
+        .rv {
+            opacity: 0;
+            transform: translateY(24px);
+            transition: .6s
+        }
+
+        .rv.in {
+            opacity: 1;
+            transform: none
+        }
+
+        .fc:hover {
+            transform: rotate(-1.5deg) scale(1.02)
+        }
+
+        .fc {
+            transition: transform .2s
+        }
+
+        .em {
+            font-size: 44px;
+            display: inline-block
+        }
+
+        .fc:hover .em {
+            animation: bob .6s
+        }
+
+        .cta {
+            background: var(--tom);
+            color: #fff;
+            text-align: center;
+            border-block: 3px solid var(--ink);
+            padding: 50px 4vw
+        }
+
+        .auth {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 16px;
+            position: relative;
+            overflow: hidden
+        }
+
+        .authc {
+            width: min(440px, 100%);
+            position: relative;
+            z-index: 1
+        }
+
+        .ad {
+            position: absolute;
+            font-size: 70px;
+            opacity: .5
+        }
+
+        .shake {
+            animation: shake .4s
+        }
+
+        .load {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            text-align: center;
+            font: 700 22px Fredoka
+        }
+
+        .pot {
+            font-size: 90px;
+            animation: bob 1s infinite
+        }
+
+        .shell {
+            display: grid;
+            grid-template-columns: 230px 1fr;
+            min-height: 100vh
+        }
+
+        aside {
+            padding: 14px;
+            border-right: 3px solid var(--ink);
+            background: var(--card);
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow: auto
+        }
+
+        aside .b {
+            display: flex;
+            gap: 8px;
+            width: 100%;
+            margin-bottom: 8px;
+            text-align: left;
+            box-shadow: none
+        }
+
+        aside .b.on {
+            background: var(--tom);
+            color: #fff
+        }
+
+        .main {
+            padding: 16px 20px 90px;
+            min-width: 0
+        }
+
+        .top {
+            display: flex;
+            gap: 10px;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            margin-bottom: 14px
+        }
+
+        .kpi {
+            background: var(--card);
+            border: 3px solid var(--ink);
+            border-radius: 18px;
+            padding: 12px;
+            box-shadow: 4px 4px 0 var(--ink)
+        }
+
+        .kpi b {
+            font: 700 28px Fredoka;
+            display: block
+        }
+
+        .ke {
+            font-size: 26px
+        }
+
+        .enter .card,
+        .enter .kpi {
+            animation: pop .45s both
+        }
+
+        .enter .card:nth-child(2),
+        .enter .kpi:nth-child(2) {
+            animation-delay: .06s
+        }
+
+        .enter .card:nth-child(3),
+        .enter .kpi:nth-child(3) {
+            animation-delay: .12s
+        }
+
+        .enter .card:nth-child(4),
+        .enter .kpi:nth-child(4) {
+            animation-delay: .18s
+        }
+
+        .tw {
+            overflow-x: auto
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 100%
+        }
+
+        td,
+        th {
+            padding: 6px 8px;
+            border-bottom: 2px dashed var(--line, #d9c3b0);
+            text-align: left;
+            font-size: 14px;
+            vertical-align: middle
+        }
+
+        .tile {
+            height: 92px;
+            border-radius: 14px;
+            border: 3px solid var(--ink);
+            display: grid;
+            place-items: center;
+            font-size: 52px;
+            margin-bottom: 8px;
+            background: linear-gradient(135deg, var(--mus), var(--pink));
+            transition: transform .2s
+        }
+
+        .card:hover .tile {
+            transform: scale(1.04) rotate(-2deg)
+        }
+
+        .tile.v {
+            background: linear-gradient(135deg, var(--mint), var(--mus))
+        }
+
+        .veg {
+            display: inline-block;
+            width: 13px;
+            height: 13px;
+            border: 2px solid #2e8b57;
+            border-radius: 3px;
+            position: relative;
+            margin-right: 5px
+        }
+
+        .veg:after {
+            content: "";
+            position: absolute;
+            inset: 2px;
+            border-radius: 50%;
+            background: #2e8b57
+        }
+
+        .veg.n {
+            border-color: #c0392b
+        }
+
+        .veg.n:after {
+            background: #c0392b
+        }
+
+        .tb {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+            gap: 12px
+        }
+
+        .tt {
+            border: 3px solid var(--ink);
+            border-radius: 18px;
+            padding: 10px;
+            text-align: center;
+            background: var(--card)
+        }
+
+        .tt .em {
+            font-size: 36px
+        }
+
+        .tt.Busy {
+            background: var(--mus);
+            color: var(--dk)
+        }
+
+        .tt.Reserved {
+            background: var(--pink);
+            color: var(--dk)
+        }
+
+        .tt.Cleaning {
+            background: #bfe3ff;
+            color: var(--dk)
+        }
+
+        .tt.Bill {
+            background: var(--mint);
+            color: var(--dk)
+        }
+
+        .bar {
+            height: 16px;
+            border-radius: 9px;
+            border: 2px solid var(--ink);
+            background: var(--tom);
+            transform-origin: left;
+            animation: grow .8s both
+        }
+
+        .bw {
+            display: grid;
+            grid-template-columns: 120px 1fr 40px;
+            gap: 8px;
+            align-items: center;
+            font-size: 14px;
+            margin: 5px 0
+        }
+
+        .track {
+            display: flex;
+            justify-content: space-between;
+            margin: 10px 0;
+            position: relative
+        }
+
+        .track:before {
+            content: "";
+            position: absolute;
+            left: 5%;
+            right: 5%;
+            top: 20px;
+            height: 5px;
+            background: var(--ink);
+            opacity: .2;
+            border-radius: 3px
+        }
+
+        .stp {
+            text-align: center;
+            font-size: 12px;
+            position: relative;
+            width: 20%
+        }
+
+        .stp i {
+            display: grid;
+            place-items: center;
+            font-style: normal;
+            font-size: 22px;
+            width: 42px;
+            height: 42px;
+            margin: 0 auto 2px;
+            border: 3px solid var(--ink);
+            border-radius: 50%;
+            background: var(--card)
+        }
+
+        .stp.d i {
+            background: var(--mint)
+        }
+
+        .stp.c i {
+            background: var(--mus);
+            animation: bob 1s infinite
+        }
+
+        .ki {
+            border-left: 8px solid var(--mus);
+            margin-bottom: 10px
+        }
+
+        .ki.late {
+            border-left-color: var(--tom)
+        }
+
+        .ki.rush {
+            border-left-color: var(--tom);
+            animation: pulse 1.6s infinite
+        }
+
+        .drawer {
+            position: fixed;
+            right: 0;
+            top: 0;
+            bottom: 0;
+            width: min(400px, 100%);
+            background: var(--bg);
+            border-left: 3px solid var(--ink);
+            padding: 16px;
+            overflow: auto;
+            z-index: 20;
+            animation: sl .3s
+        }
+
+        .fab {
+            position: fixed;
+            right: 18px;
+            bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+            z-index: 15;
+            font-size: 18px
+        }
+
+        .bump {
+            animation: bob .5s
+        }
+
+        .wheel {
+            width: 230px;
+            height: 230px;
+            border-radius: 50%;
+            border: 4px solid var(--ink);
+            margin: 10px auto;
+            background: conic-gradient(var(--tom) 0 60deg, var(--mus) 0 120deg, var(--mint) 0 180deg, var(--pink) 0 240deg, #bfe3ff 0 300deg, #fff 0 360deg);
+            transition: transform 3s cubic-bezier(.1, .7, .1, 1);
+            position: relative
+        }
+
+        .wp {
+            text-align: center;
+            font-size: 30px;
+            margin-bottom: -18px;
+            position: relative;
+            z-index: 2
+        }
+
+        .toast {
+            position: fixed;
+            left: 50%;
+            bottom: 24px;
+            transform: translateX(-50%);
+            background: var(--ink);
+            color: var(--bg);
+            padding: 10px 18px;
+            border-radius: 99px;
+            z-index: 50;
+            font-weight: 700;
+            animation: pop .3s
+        }
+
+        .cf {
+            position: fixed;
+            top: -30px;
+            font-size: 28px;
+            z-index: 60;
+            pointer-events: none;
+            animation: cf 1.8s ease-in forwards
+        }
+
+        .spark {
+            width: 100%;
+            max-width: 520px
+        }
+
+        .spark polyline {
+            stroke-dasharray: 900;
+            stroke-dashoffset: 900;
+            animation: dr 1.4s forwards
+        }
+
+        .don {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 3px solid var(--ink);
+            display: grid;
+            place-items: center;
+            font: 700 22px Fredoka
+        }
+
+        .q svg {
+            width: 150px;
+            height: 150px;
+            background: #fff;
+            border: 3px solid var(--ink);
+            border-radius: 12px;
+            padding: 6px
+        }
+
+        .branch-card {
+            display: flex;
+            flex-direction: column;
+            gap: 8px
+        }
+
+        .branch-card .b {
+            align-self: flex-start
+        }
+
+        .branch-card.selected {
+            outline: 4px solid var(--mint)
+        }
+
+        @keyframes fl {
+            50% {
+                transform: translateY(-16px) rotate(8deg)
+            }
+        }
+
+        @keyframes wob {
+            50% {
+                transform: rotate(4deg) scale(1.03)
+            }
+        }
+
+        @keyframes mq {
+            to {
+                transform: translateX(-50%)
+            }
+        }
+
+        @keyframes bob {
+            50% {
+                transform: translateY(-8px) scale(1.1)
+            }
+        }
+
+        @keyframes pop {
+            from {
+                opacity: 0;
+                transform: scale(.9) translateY(10px)
+            }
+        }
+
+        @keyframes shake {
+            25% {
+                transform: translateX(-8px)
+            }
+
+            75% {
+                transform: translateX(8px)
+            }
+        }
+
+        @keyframes grow {
+            from {
+                transform: scaleX(0)
+            }
+        }
+
+        @keyframes dr {
+            to {
+                stroke-dashoffset: 0
+            }
+        }
+
+        @keyframes sl {
+            from {
+                transform: translateX(100%)
+            }
+        }
+
+        @keyframes cf {
+            to {
+                transform: translateY(105vh) rotate(540deg)
+            }
+        }
+
+        @keyframes pulse {
+            50% {
+                box-shadow: 0 0 0 6px rgba(255, 90, 60, .35)
+            }
+        }
+
+        @media(max-width:820px) {
+            .hero {
+                grid-template-columns: 1fr
+            }
+
+            .lt nav {
+                display: none
+            }
+
+            .shell {
+                grid-template-columns: 1fr
+            }
+
+            aside {
+                position: static;
+                height: auto;
+                display: flex;
+                gap: 6px;
+                overflow-x: auto;
+                border-right: 0;
+                border-bottom: 3px solid var(--ink)
+            }
+
+            aside .b {
+                width: auto;
+                white-space: nowrap;
+                margin: 0
+            }
+        }
+
+        @media(prefers-reduced-motion:reduce) {
+            * {
+                animation: none !important;
+                transition: none !important
+            }
+
+            .rv {
+                opacity: 1;
+                transform: none
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="app"></div>
+    <div id="ts"></div>
+    <script>
+        const $ = s => document.querySelector(s), rs = n => '₹' + Math.round(n).toLocaleString('en-IN'), pad = n => String(n).padStart(2, '0'), now = () => { const d = new Date(); return pad(d.getHours()) + ':' + pad(d.getMinutes()) }, esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c])), val = i => ($('#' + i) || {}).value || '', uid = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), b => b.toString(36).padStart(2, '0')).join('').toUpperCase().slice(0, 12);
+        const MEN = [['m1', '🍖', 'Mutton Raan', 'Signature', 0, 1850, 90, 'Slow-roasted leg in wada masala'], ['m2', '🍗', 'Chicken Raan', 'Signature', 0, 1250, 75, 'Marinated, slow-cooked, fall-off-the-bone'], ['m3', '🥘', 'Mutton Kharda', 'Mutton', 0, 540, 25, 'Fiery green-chilli mutton'], ['m4', '🍛', 'Mutton Masala', 'Mutton', 0, 560, 30, 'Rich and rustic, made for bhakri'], ['m5', '🍱', 'Gavakadchi Thali', 'Thali', 0, 480, 20, 'Village-style chicken thali'], ['m6', '🍱', 'Mutton Thali', 'Thali', 0, 620, 25, 'Mutton, rice, bhakri, solkadhi'], ['m7', '🥗', 'Veg Thali', 'Thali', 1, 320, 15, 'Seasonal sabzi, dal, bhakri, sweet'], ['m8', '🧀', 'Paneer Butter Masala', 'Veg', 1, 320, 20, 'Creamy tomato gravy'], ['m9', '🍚', 'Chicken Biryani', 'Biryani', 0, 380, 30, 'Layered, fragrant, dum-cooked'], ['m10', '🫓', 'Jowar Bhakri', 'Breads', 1, 40, 8, 'Hand-patted, hot off the tawa'], ['m11', '🥤', 'Solkadhi', 'Drinks', 1, 70, 3, 'Kokum and coconut cooler'], ['m12', '🍮', 'Shrikhand', 'Sweets', 1, 90, 3, 'Saffron cardamom hung curd']].map(a => ({ id: a[0], e: a[1], n: a[2], cat: a[3], v: a[4], p: a[5], pr: a[6], d: a[7], av: 1, rt: (4 + (a[5] * 7 % 10) / 10).toFixed(1), sold: 10 + a[5] % 23 }));
+        const ROLES = { cust: ['Customer', '🧁', 'Order, book and earn treats'], chef: ['Chef', '👨‍🍳', 'Run the kitchen board'], staff: ['Staff', '🛎️', 'Floor, tables and billing'], admin: ['Admin', '👑', 'Run the whole restaurant'] };
+        const BRANCHES = [
+            { id: 'handewadi', name: 'Handewadi', city: 'Pune', address: 'Handewadi, Pune, Maharashtra', phone: '+91 90000 10001', hours: '11:00 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 72, parking: 'Available', status: 'Open' },
+            { id: 'wagholi', name: 'Wagholi', city: 'Pune', address: 'Wagholi, Pune, Maharashtra', phone: '+91 90000 10002', hours: '11:00 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 64, parking: 'Available', status: 'Open' },
+            { id: 'bhosari', name: 'Bhosari', city: 'Pune', address: 'Bhosari, Pune, Maharashtra', phone: '+91 90000 10003', hours: '11:00 AM – 10:30 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 58, parking: 'Limited', status: 'Open' },
+            { id: 'hinjawadi', name: 'Hinjawadi', city: 'Pune', address: 'Hinjawadi, Pune, Maharashtra', phone: '+91 90000 10004', hours: '11:30 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 84, parking: 'Available', status: 'Open' },
+            { id: 'kharadi', name: 'Kharadi', city: 'Pune', address: 'Kharadi, Pune, Maharashtra', phone: '+91 90000 10005', hours: '11:00 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 68, parking: 'Available', status: 'Open' },
+            { id: 'baner', name: 'Baner', city: 'Pune', address: 'Baner, Pune, Maharashtra', phone: '+91 90000 10006', hours: '11:00 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 76, parking: 'Limited', status: 'Open' },
+            { id: 'hadapsar', name: 'Hadapsar', city: 'Pune', address: 'Hadapsar, Pune, Maharashtra', phone: '+91 90000 10007', hours: '11:00 AM – 10:30 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 60, parking: 'Available', status: 'Open' },
+            { id: 'kothrud', name: 'Kothrud', city: 'Pune', address: 'Kothrud, Pune, Maharashtra', phone: '+91 90000 10008', hours: '11:00 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 56, parking: 'Limited', status: 'Open' },
+            { id: 'wakad', name: 'Wakad', city: 'Pune', address: 'Wakad, Pune, Maharashtra', phone: '+91 90000 10009', hours: '11:00 AM – 11:00 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 70, parking: 'Available', status: 'Open' },
+            { id: 'kondhwa', name: 'Kondhwa', city: 'Pune', address: 'Kondhwa, Pune, Maharashtra', phone: '+91 90000 10010', hours: '11:00 AM – 10:30 PM', cuisine: 'Maharashtrian · Non-veg & Veg', capacity: 52, parking: 'Available', status: 'Open' }
+        ];
+        const branch = id => BRANCHES.find(b => b.id == id) || BRANCHES[0];
+        const NAV = { cust: [['branches', '📍', 'Find a branch'], ['home', '🏠', 'Home'], ['menu', '🍽️', 'Menu'], ['reserve', '📅', 'Reserve'], ['orders', '🛵', 'My orders'], ['table', '🪑', 'Table and bill'], ['rewards', '🎁', 'Rewards'], ['favs', '💖', 'Favourites'], ['reviews', '⭐', 'Reviews'], ['profile', '🙂', 'Profile']], chef: [['board', '🔥', 'Order board'], ['prep', '📝', 'Prep list'], ['stock', '📦', 'Stock'], ['specials', '✨', 'Specials'], ['stats', '📈', 'Kitchen stats']], staff: [['floor', '🗺️', 'Floor map'], ['reqs', '🔔', 'Requests'], ['checkin', '📲', 'Check-in'], ['walkin', '🚶', 'Walk-ins'], ['take', '✍️', 'Take order'], ['serve', '🍛', 'Serve'], ['billing', '💳', 'Billing'], ['tasks', '🧹', 'Tasks'], ['shift', '⏱️', 'Shift and tips'], ['notes', '📒', 'Handover']], admin: [['dash', '📊', 'Overview'], ['branches', '🏬', 'Branch manager'], ['book', '📅', 'Bookings'], ['menu', '🍲', 'Menu'], ['team', '👥', 'Team'], ['inv', '🥬', 'Inventory'], ['offers', '🏷️', 'Offers'], ['revs', '💬', 'Reviews'], ['crm', '🧑‍🤝‍🧑', 'Customers'], ['ana', '📈', 'All-branch analytics'], ['set', '⚙️', 'Settings'], ['audit', '🧾', 'Audit log']] };
+        const T = Date.now(), S = {
+            view: 'land', role: 'cust', nav: 'home', name: 'Foodie', branchId: 'handewadi', lg: { role: 'cust', tab: 'in', step: 0 }, cart: {}, cartOpen: 0, ot: 'dine', cat: 'All', q: '', vo: 0, sort: 'pop', fav: ['m1', 'm6'], myTb: null, myRes: null,
+            tables: [2, 2, 4, 4, 4, 6, 6, 8, 2, 4].map((c, i) => ({ id: 'T' + (i + 1), cap: c, st: ['T1', 'T3', 'T5'].includes('T' + (i + 1)) ? 'Busy' : i == 6 ? 'Reserved' : i == 8 ? 'Cleaning' : 'Free' })),
+            orders: [{ id: 101, branchId: 'handewadi', tb: 'T3', who: 'Guest', items: [{ id: 'm6', q: 2 }, { id: 'm10', q: 4 }], st: 'Preparing', t: T - 14 * 6e4 }, { id: 102, branchId: 'handewadi', tb: 'T5', who: 'Guest', items: [{ id: 'm2', q: 1 }, { id: 'm9', q: 1 }], st: 'New', t: T - 3 * 6e4, rush: 1, note: 'Peanut allergy at this table' }, { id: 103, branchId: 'handewadi', tb: 'T1', who: 'Guest', items: [{ id: 'm7', q: 2 }], st: 'Ready', t: T - 22 * 6e4 }], on: 104,
+            res: [{ id: 'R1', branchId: 'handewadi', who: 'Patil family', slot: '13:00', g: 5, seat: 'Family', st: 'Booked', tok: 'PATIL1' }, { id: 'R2', branchId: 'handewadi', who: 'Sneha K', slot: '13:30', g: 2, seat: 'Indoor', st: 'Booked', tok: 'SNEHA2' }, { id: 'R3', branchId: 'handewadi', who: 'Rohit M', slot: '20:00', g: 8, seat: 'Group', st: 'Booked', tok: 'ROHIT3' }], rn: 4,
+            reqs: [{ id: 1, tb: 'T3', r: 'Water', done: 0 }, { id: 2, tb: 'T1', r: 'Call waiter', done: 0 }], wl: [{ n: 'Kulkarni', g: 4 }], pays: [], logs: ['09:00  Day started'], nt: [],
+            inv: [['Mutton', 18, 'kg', 10], ['Chicken', 22, 'kg', 12], ['Jowar flour', 6, 'kg', 10], ['Paneer', 9, 'kg', 5], ['Basmati rice', 40, 'kg', 15], ['Kokum', 2, 'kg', 3]],
+            staff: [{ n: 'Sachin', r: 'Head chef', sh: '11:00-20:00', in: 1 }, { n: 'Meena', r: 'Waiter', sh: '11:00-19:00', in: 1 }, { n: 'Aarav', r: 'Reception', sh: '10:00-18:00', in: 1 }, { n: 'Vikas', r: 'Waiter', sh: '15:00-23:00', in: 0 }],
+            cp: [{ c: 'WADA20', d: '20% off bills above ₹999', t: 'p', v: 20, min: 999, on: 1 }, { c: 'FAM100', d: '₹100 off bills above ₹600', t: 'f', v: 100, min: 600, on: 1 }],
+            rv: [{ n: 'Anita', s: 5, m: 'The Raan melted in our mouths!', r: '', hide: 0 }, { n: 'Dev', s: 4, m: 'Loved the pre-order, zero waiting.', r: 'Thanks Dev, see you soon!', hide: 0 }],
+            cust: [['Anita R', 9, 8200], ['Dev P', 5, 4100], ['Sneha K', 3, 2300], ['Rohit M', 2, 5200]], pts: 240, spins: 1, rot: 0, cpn: null, redeem: 0, tip: 0, split: 1,
+            tasks: [['Wipe all tables', 0], ['Refill water jugs', 0], ['Check washrooms', 0], ['Fold napkins', 0]], chk: [['Marinate Raan overnight', 1], ['Prep onion masala', 0], ['Dough for bhakri', 0], ['Chop herbs', 0]], notes: [{ t: '08:55', m: 'Tandoor gas cylinder replaced.' }],
+            sh: { in: 0, since: 0, tips: [], brk: 0 }, spec: null, set: { gst: 5, adv: 50, grace: 15 }, rev7: [18400, 22100, 19800, 25400, 31200, 38900, 27300], ing: {}, stars: 5, tags: [], anim: 1, bump: 0, busy: 0, rc: null, prof: { phone: '98765 43210', diet: 'Non-veg', allergy: 'None' }, lastRes: { g: 2, slot: null, seat: 'Indoor', occ: '' }
+        };
+        S.tablesByBranch = Object.fromEntries(BRANCHES.map(b => [b.id, b.id == 'handewadi' ? S.tables : S.tables.map(t => ({ ...t, st: 'Free' }))]));
+        const branchTables = () => S.tablesByBranch[S.branchId] || (S.tablesByBranch[S.branchId] = []);
+        const DEMO_METRICS = { handewadi: { revenue: 1284000, orders: 842, bookings: 196, rating: 4.7 }, wagholi: { revenue: 1162500, orders: 768, bookings: 174, rating: 4.6 }, bhosari: { revenue: 972800, orders: 654, bookings: 142, rating: 4.5 }, hinjawadi: { revenue: 1496000, orders: 923, bookings: 213, rating: 4.8 }, kharadi: { revenue: 1374000, orders: 875, bookings: 205, rating: 4.6 }, baner: { revenue: 1328500, orders: 831, bookings: 188, rating: 4.7 }, hadapsar: { revenue: 1042500, orders: 710, bookings: 163, rating: 4.5 }, kothrud: { revenue: 918400, orders: 621, bookings: 139, rating: 4.4 }, wakad: { revenue: 1217500, orders: 792, bookings: 181, rating: 4.6 }, kondhwa: { revenue: 864200, orders: 588, bookings: 127, rating: 4.4 } };
+        const branchMetrics = b => { const d = DEMO_METRICS[b.id] || { revenue: 740000, orders: 480, bookings: 105, rating: 4.5 }, orders = S.orders.filter(o => o.branchId == b.id).length, bookings = S.res.filter(r => r.branchId == b.id).length, revenue = S.pays.filter(p => p.branchId == b.id).reduce((n, p) => n + p.amt, 0); return { revenue: d.revenue + revenue, orders: d.orders + orders, bookings: d.bookings + bookings, rating: d.rating } };
+        const allBranchMetrics = () => BRANCHES.reduce((a, b) => { const m = branchMetrics(b); a.revenue += m.revenue; a.orders += m.orders; a.bookings += m.bookings; return a }, { revenue: 0, orders: 0, bookings: 0 });
+        const nt = (to, m) => S.nt.unshift({ to, m: now() + '  ' + m }), lg = m => S.logs.unshift(now() + '  ' + m), toast = m => { $('#ts').innerHTML = `<div class="toast" role="status">${m}</div>`; clearTimeout(toast.h); toast.h = setTimeout(() => $('#ts').innerHTML = '', 2400) };
+        const mi = id => S.menu.find(m => m.id == id), tbl = id => branchTables().find(t => t.id == id), osub = o => o.items.reduce((a, i) => a + mi(i.id).p * i.q, 0), cart = () => Object.entries(S.cart).filter(([, v]) => v.q > 0).map(([id, v]) => ({ id, q: v.q, sp: v.sp || '' })), mine = () => S.orders.filter(o => o.who == 'me'), unpaid = tb => S.orders.filter(o => (o.branchId || 'handewadi') == S.branchId && o.tb == tb && !o.paid && o.st != 'Cancelled');
+        S.menu = MEN;
+        const boom = () => { for (let i = 0; i < 26; i++) { const e = document.createElement('span'); e.className = 'cf'; e.textContent = ['🎉', '🍕', '✨', '🍰', '🌶️', '💖'][i % 6]; e.style.left = Math.random() * 100 + 'vw'; e.style.animationDelay = Math.random() * .5 + 's'; document.body.appendChild(e); setTimeout(() => e.remove(), 2600) } };
+        const K = (l, v, e) => `<div class="kpi"><span class="ke">${e}</span><div class="mut">${l}</div><b>${v}</b></div>`, C = (t, b, x = '') => `<section class="card ${x}"><h3>${t}</h3>${b}</section>`;
+        const TB = (h, r) => `<div class="tw"><table><tr>${h.map(x => `<th>${x}</th>`).join('')}</tr>${r.map(c => `<tr>${c.map(x => `<td>${x}</td>`).join('')}</tr>`).join('') || `<tr><td colspan="${h.length}" class="mut">Nothing here yet</td></tr>`}</table></div>`;
+        const BR = l => { const m = Math.max(1, ...l.map(x => x[1])); return l.map(([n, v]) => `<div class="bw"><span>${n}</span><div class="bar" style="width:${v / m * 100}%"></div><b>${v}</b></div>`).join('') };
+        const SP = a => { const w = 420, h = 140, m = Math.max(...a) * 1.1, p = a.map((v, i) => [i * w / (a.length - 1), h - v / m * h]); return `<svg viewBox="0 0 ${w} ${h + 20}" class="spark" role="img" aria-label="Revenue trend"><polyline fill="none" stroke="var(--tom)" stroke-width="5" stroke-linejoin="round" points="${p.map(q => q.join(',')).join(' ')}"/>${p.map(q => `<circle cx="${q[0]}" cy="${q[1]}" r="6" fill="var(--mus)" stroke="var(--ink)" stroke-width="2.5"/>`).join('')}</svg>` };
+        function qr(tok) { let h = 0; for (const c of tok) h = (h * 31 + c.charCodeAt(0)) >>> 0; const r = () => (h ^= h << 13, h ^= h >>> 17, h ^= h << 5, (h >>> 0) % 100); let s = ''; for (let y = 0; y < 21; y++)for (let x = 0; x < 21; x++) { const f = (x < 7 && y < 7) || (x > 13 && y < 7) || (x < 7 && y > 13); let on; if (f) { const a = x > 13 ? x - 14 : x, b = y > 13 ? y - 14 : y; on = a == 0 || a == 6 || b == 0 || b == 6 || (a > 1 && a < 5 && b > 1 && b < 5) } else on = r() < 48; if (on) s += `<rect x="${x}" y="${y}" width="1" height="1"/>` } return `<svg viewBox="-1 -1 23 23" aria-label="Demo QR ${tok}"><g fill="#3b2230">${s}</g></svg>` }
+        const fmm = m => { m = ((m % 1440) + 1440) % 1440; return pad(Math.floor(m / 60)) + ':' + pad(m % 60) }, again = id => { const o = S.orders.find(x => x.id == id); if (!o) return; if (o.branchId && o.branchId != S.branchId && !switchCustomerBranch(o.branchId)) return; o.items.forEach(i => S.cart[i.id] = { q: i.q }); S.cartOpen = 1; rd() };
+        const go = n => { S.nav = n; S.anim = 1; S.cartOpen = 0; rd() };
+        /* ---------- landing ---------- */
+        function land() {
+            const D = MEN.slice(0, 6); return `<header class="lt"><div class="logo">🍖 Shaurya<b>wada</b></div><nav><a href="#how">How it works</a><a href="#dishes">Dishes</a><a href="#roles">Dashboards</a></nav><button class="b w" onclick="S.lg.tab='in';S.view='login';rd()">Log in</button><button class="b t" onclick="S.lg.tab='up';S.view='login';rd()">Sign up</button></header>
 <section class="hero"><div><span class="pill">${esc(branch(S.branchId).name)}, ${esc(branch(S.branchId).city)} 🌶️ Wada-style dining</span><h1>Hungry? Book it, pre-order it, bite it!</h1><p style="font-size:18px">Pick your table, order your Raan before you arrive and walk straight into a hot, happy meal. No queues, no waiting, just tasty.</p><div class="row"><button class="b t big" onclick="S.lg.tab='up';S.view='login';rd()">Start your feast 🍽️</button><a class="b w big" href="#dishes" style="text-decoration:none">Peek at the dishes</a></div><p class="mut">Powered by Team ARVPS. Demo app: any phone, email and password works.</p></div>
-<div class="plate"><div class="disc">🍛</div>${['🍗','🌶️','🫓','🥤','🍮','🍖'].map((e,i)=>`<span class="orb o${i}">${e}</span>`).join('')}</div></section>
-<div class="mq"><div>${[1,2].map(()=>MEN.map(m=>`<span>${m.e} ${m.n}</span>`).join('')).join('')}</div></div>
-<section class="sec" id="how"><h2 class="rv">Three tasty steps</h2><div class="g">${[['🔎','Find','Browse the menu and pick a table time'],['👨‍🍳','We cook','The kitchen times your dishes to your arrival'],['😋','Eat','Scan the table QR, order more, pay, smile']].map(([e,t,d],i)=>`<div class="card fc rv" style="transition-delay:${i*.1}s"><span class="em">${e}</span><h3>${t}</h3><div class="mut">${d}</div></div>`).join('')}</div></section>
-<section class="sec" id="dishes" style="padding-top:0"><h2 class="rv">Dishes people drool over</h2><div class="g">${D.map(m=>`<div class="card fc rv"><div class="tile ${m.v?'v':''}">${m.e}</div><div class="row sp"><h3>${m.n}</h3><b>${rs(m.p)}</b></div><div class="mut">${m.d}</div></div>`).join('')}</div></section>
-<section class="sec" id="roles" style="padding-top:0"><h2 class="rv">One kitchen, four dashboards</h2><div class="g">${Object.entries(ROLES).map(([k,[n,e,d]])=>`<div class="card fc rv"><span class="em">${e}</span><h3>${n} dashboard</h3><div class="mut">${d}. ${NAV[k].length} tools inside.</div><button class="b m" style="margin-top:10px" onclick="S.lg.role='${k}';S.lg.tab='in';S.view='login';rd()">Try as ${n}</button></div>`).join('')}</div></section>
-<section class="sec" style="padding-top:0"><div class="g">${[['Anita','The Raan melted in our mouths. Pre-ordering saved us an hour!'],['Dev','Scanned the table QR, ordered bhakri twice, paid in seconds.'],['Chef Sachin','The board tells me exactly when to fire each dish. Calm kitchen!']].map(([n,t])=>`<div class="card rv">“${t}”<div class="mut" style="margin-top:6px">${n} ⭐⭐⭐⭐⭐</div></div>`).join('')}</div></section>
+<div class="plate"><div class="disc">🍛</div>${['🍗', '🌶️', '🫓', '🥤', '🍮', '🍖'].map((e, i) => `<span class="orb o${i}">${e}</span>`).join('')}</div></section>
+<div class="mq"><div>${[1, 2].map(() => MEN.map(m => `<span>${m.e} ${m.n}</span>`).join('')).join('')}</div></div>
+<section class="sec" id="how"><h2 class="rv">Three tasty steps</h2><div class="g">${[['🔎', 'Find', 'Browse the menu and pick a table time'], ['👨‍🍳', 'We cook', 'The kitchen times your dishes to your arrival'], ['😋', 'Eat', 'Scan the table QR, order more, pay, smile']].map(([e, t, d], i) => `<div class="card fc rv" style="transition-delay:${i * .1}s"><span class="em">${e}</span><h3>${t}</h3><div class="mut">${d}</div></div>`).join('')}</div></section>
+<section class="sec" id="dishes" style="padding-top:0"><h2 class="rv">Dishes people drool over</h2><div class="g">${D.map(m => `<div class="card fc rv"><div class="tile ${m.v ? 'v' : ''}">${m.e}</div><div class="row sp"><h3>${m.n}</h3><b>${rs(m.p)}</b></div><div class="mut">${m.d}</div></div>`).join('')}</div></section>
+<section class="sec" id="roles" style="padding-top:0"><h2 class="rv">One kitchen, four dashboards</h2><div class="g">${Object.entries(ROLES).map(([k, [n, e, d]]) => `<div class="card fc rv"><span class="em">${e}</span><h3>${n} dashboard</h3><div class="mut">${d}. ${NAV[k].length} tools inside.</div><button class="b m" style="margin-top:10px" onclick="S.lg.role='${k}';S.lg.tab='in';S.view='login';rd()">Try as ${n}</button></div>`).join('')}</div></section>
+<section class="sec" style="padding-top:0"><div class="g">${[['Anita', 'The Raan melted in our mouths. Pre-ordering saved us an hour!'], ['Dev', 'Scanned the table QR, ordered bhakri twice, paid in seconds.'], ['Chef Sachin', 'The board tells me exactly when to fire each dish. Calm kitchen!']].map(([n, t]) => `<div class="card rv">“${t}”<div class="mut" style="margin-top:6px">${n} ⭐⭐⭐⭐⭐</div></div>`).join('')}</div></section>
 <section class="cta"><h2 style="color:#fff">Your table is warm and waiting 🔥</h2><button class="b big" onclick="S.lg.tab='up';S.view='login';rd()">Create a free account</button></section>
 <footer class="sec mut" style="text-align:center">Made with love and masala by Team ARVPS for Hotel Shauryawada. Menu and prices are sample data.</footer>`}
-/* ---------- login ---------- */
-const sv=()=>['lid','lpw','lname'].forEach(k=>{const e=$('#'+k);if(e)S.lg[k]=e.value});
-function login(){const L=S.lg;return`<div class="auth"><span class="ad fl" style="top:6%;left:6%">🍕</span><span class="ad fl" style="bottom:8%;right:8%">🍜</span><span class="ad fl" style="top:12%;right:12%">🧁</span><div class="card authc ${L.err?'shake':''}"><div class="logo" style="text-align:center;cursor:pointer" onclick="S.view='land';rd()">🍖 Shaurya<b>wada</b></div><div class="row" style="margin:12px 0"><button class="b ${L.tab=='in'?'t':'w'} s" onclick="sv();S.lg.tab='in';rd()">Log in</button><button class="b ${L.tab=='up'?'t':'w'} s" onclick="sv();S.lg.tab='up';rd()">Sign up</button></div>
-<div class="mut">I am a</div><div class="row" style="margin:6px 0 12px">${Object.entries(ROLES).map(([k,[n,e]])=>`<span class="chip ${L.role==k?'on':''}" role="button" tabindex="0" onclick="sv();S.lg.role='${k}';rd()">${e} ${n}</span>`).join('')}</div>
-${L.step?`<p>We sent a 4-digit code to ${esc(L.lid)}. Type any 4 digits.</p><input id="otp" inputmode="numeric" maxlength="4" placeholder="1234" style="width:100%;font-size:24px;letter-spacing:10px;text-align:center"><button class="b t big" style="width:100%;margin-top:12px" onclick="enter()">Verify and enter</button>`:`${L.tab=='up'?`<input id="lname" placeholder="Your name" value="${esc(L.lname||'')}" style="width:100%;margin-bottom:10px">`:''}<input id="lid" placeholder="Phone number or email" value="${esc(L.lid||'')}" style="width:100%;margin-bottom:10px"><input id="lpw" type="password" placeholder="Password" value="${esc(L.lpw||'')}" style="width:100%"><div class="mut" style="margin:6px 0">${L.err?'Add a phone or email and a password to continue.':'Demo mode: anything works.'}</div><button class="b t big" style="width:100%" onclick="doLogin()">${L.tab=='up'?'Create account':'Log in'}</button>`}</div></div>`}
-function doLogin(){sv();const L=S.lg;if(!L.lid||!L.lpw){L.err=1;rd();L.err=0;return}if(/^[\d\s+]{7,}$/.test(L.lid)&&!L.step){L.step=1;rd();return}enter()}
-function enter(){const L=S.lg;S.name=(L.lname||(L.lid||'Foodie').split('@')[0]).replace(/\d/g,'').trim()||'Foodie';S.name=S.name[0].toUpperCase()+S.name.slice(1);S.view='load';rd();setTimeout(()=>{S.view='app';S.role=L.role;S.nav=NAV[S.role][0][0];S.anim=1;L.step=0;lg(S.name+' signed in as '+S.role);rd();toast('Welcome, '+S.name+'! 🎉');boom()},1300)}
-const load=()=>`<div class="load"><div><div class="pot">🍲</div>Cooking up your dashboard...</div></div>`;
-/* ---------- shell ---------- */
-function app(){const R=ROLES[S.role],n=S.nt.filter(x=>x.to==S.role).length,cc=cart().reduce((a,i)=>a+i.q,0),P=PG[S.role+'_'+S.nav];
-return`<div class="shell"><aside><div class="logo" style="margin-bottom:12px">🍖 Shaurya<b>wada</b></div>${NAV[S.role].map(([k,e,l])=>`<button class="b ${S.nav==k?'on':''}" onclick="go('${k}')">${e} ${l}</button>`).join('')}</aside><div class="main"><div class="top"><div><h2 style="margin:0">${R[1]} Hi ${esc(S.name)}!</h2><span class="mut">${R[0]} dashboard · ${esc(branch(S.branchId).name)}</span></div><div class="row">${S.role!='cust'?`<select aria-label="Select operational branch" onchange="switchBranch(this.value)">${BRANCHES.map(b=>`<option value="${b.id}" ${S.branchId==b.id?'selected':''}>${esc(b.name)}</option>`).join('')}</select>`:''}<select aria-label="Switch demo role" onchange="S.role=this.value;S.nav=NAV[S.role][0][0];S.anim=1;rd()">${Object.entries(ROLES).map(([k,v])=>`<option value="${k}" ${S.role==k?'selected':''}>${v[1]} ${v[0]}</option>`).join('')}</select><button class="b w" onclick="bell()">🔔 ${n}</button><button class="b w" onclick="S.view='land';rd()">Log out</button></div></div><div class="${S.anim?'enter':''}">${P()}</div></div>
-${S.role=='cust'?`<button class="b t fab ${S.bump?'bump':''}" onclick="S.cartOpen=1;rd()">🛒 ${cc}</button>`:''}${S.cartOpen?drawer():''}</div>`}
-function bell(){const l=S.nt.filter(x=>x.to==S.role);toast(l.length?l[0].m:'No new notifications');S.nt=S.nt.filter(x=>x.to!=S.role);rd()}
-function drawer(){const c=cart(),f=branchTables().filter(t=>t.st=='Free'),s=c.reduce((a,i)=>a+mi(i.id).p*i.q,0);return`<div class="drawer"><div class="row sp"><h2 style="margin:0">Your basket 🧺</h2><button class="b s" onclick="S.cartOpen=0;rd()">Close</button></div><div class="mut">Branch: ${esc(branch(S.branchId).name)}</div>${c.map(i=>`<div class="card" style="margin:10px 0"><div class="row sp"><b>${mi(i.id).e} ${mi(i.id).n}</b><span>${rs(mi(i.id).p*i.q)}</span></div><div class="row sp"><select onchange="S.cart['${i.id}'].sp=this.value">${['','Less spicy','Extra spicy','No onion','No garlic'].map(o=>`<option ${i.sp==o?'selected':''} value="${o}">${o||'Regular'}</option>`).join('')}</select><span class="row"><button class="b s" onclick="cq('${i.id}',-1)">-</button><b>${i.q}</b><button class="b s" onclick="cq('${i.id}',1)">+</button></span></div></div>`).join('')||'<p>Your basket is hungry. Add something yummy!</p>'}
-<div class="row" style="margin:8px 0"><span class="chip ${S.ot=='dine'?'on':''}" role="button" tabindex="0" onclick="S.ot='dine';rd()">🪑 Dine-in</span><span class="chip ${S.ot=='pre'?'on':''}" role="button" tabindex="0" onclick="S.ot='pre';rd()">⏰ Pre-order</span></div>
-${S.ot=='dine'?(S.myTb?`<p>Ordering to table <b>${S.myTb}</b></p>`:`<select id="ctb"><option value="">Scan table QR (pick a table)</option>${f.map(t=>`<option>${t.id}</option>`).join('')}</select>`):(S.myRes?`<p>Pre-order for booking ${S.myRes.id} at ${S.myRes.slot}. The kitchen starts when you are close.</p>`:'<p class="mut">Pre-order needs a reservation. Book one first.</p>')}
-<textarea id="cnote" placeholder="Notes for the chef (allergies, extra hot...)" style="width:100%;margin:8px 0"></textarea><label><input type="checkbox" id="crush"> Rush my order 🏃</label><div class="row sp" style="margin:10px 0"><b>Subtotal</b><b>${rs(s)}</b></div><button class="b t big" style="width:100%" ${c.length?'':'disabled'} onclick="place()">Place order</button></div>`}
-const cq=(id,d)=>{const c=S.cart[id]||{q:0};c.q=Math.max(0,c.q+d);S.cart[id]=c;S.bump=1;S.anim=0;rd();S.bump=0};
-function place(){if(branch(S.branchId).status!='Open')return toast('This branch is temporarily closed');const c=cart();let tb=S.myTb,res=null;if(S.ot=='dine'){if(!tb){tb=val('ctb');if(!tb)return toast('Pick a table first');S.myTb=tb;tbl(tb).st='Busy'}}else{if(!S.myRes){S.cartOpen=0;toast('Reserve a table first');return go('reserve')}res=S.myRes.id}
-const o={id:S.on++,branchId:S.branchId,tb:res?null:tb,res,who:'me',items:c,st:res?'Scheduled':'New',t:Date.now(),rush:$('#crush').checked,note:esc(val('cnote'))};S.orders.push(o);S.cart={};nt('chef','New order #'+o.id+' · '+branch(o.branchId).name+(o.rush?' (RUSH)':''));lg('Order #'+o.id+' placed at '+branch(o.branchId).name);boom();toast('Order sent to '+branch(o.branchId).name+' kitchen!');go('orders')}
-/* ---------- customer ---------- */
-const PG={};
-PG.cust_branches=()=>{const q=(S.branchQ||'').trim().toLowerCase(),list=BRANCHES.filter(b=>!q||(b.name+' '+b.city+' '+b.address).toLowerCase().includes(q));return`<div class="card" style="margin-bottom:14px"><h2>Find your Shauryawada 📍</h2><p class="mut">Choose a location to see its menu, bookings and service. These 10 Pune locations and their contact, hours, capacity and performance details are sample prototype data.</p><input aria-label="Search city or area" placeholder="Search Pune location…" value="${esc(S.branchQ||'')}" oninput="S.branchQ=this.value;S.anim=0;rd();const e=$('#branch-search');if(e){e.focus();e.setSelectionRange(e.value.length,e.value.length)}" id="branch-search" style="width:min(100%,520px)"></div><div class="g g3">${list.map(b=>`<article class="card branch-card ${S.branchId==b.id?'selected':''}"><div class="row sp"><h3 style="margin:0">${esc(b.name)}</h3>${S.branchId==b.id?'<span class="tag g1">Selected</span>':''}</div><b>${esc(b.city)}</b><div class="mut">${esc(b.address)}<br>☎ ${esc(b.phone)}<br>🕒 ${esc(b.hours)}<br>🍲 ${esc(b.cuisine)}<br>🪑 ${b.capacity} seats · Parking: ${esc(b.parking)}</div><div class="tag g1">${esc(b.status)}</div><button class="b t" onclick="selectBranch('${b.id}')">${S.branchId==b.id?'Continue with this branch':'Select branch'}</button></article>`).join('')||'<p>No branches match that search.</p>'}</div><p class="mut" style="margin-top:14px">Sample branch data is for demonstration. Replace it with management-approved addresses, phone numbers, hours, capacity, menus and availability before launch.</p>`};
-function activeBookingFor(id){return S.res.slice().reverse().find(r=>r.me&&r.who==S.name&&(r.branchId||'handewadi')==id&&r.st=='Booked')||null}
-function switchBranch(id){if(!BRANCHES.some(b=>b.id==id))return;if(S.branchId==id)return;if(cart().length&&!confirm('Switching branches will clear your basket. Continue?')){rd();return}if(cart().length)S.cart={};S.branchId=id;S.myRes=activeBookingFor(id);S.myTb=null;S.tk='';S.sc={};toast('Now viewing '+branch(id).name);rd()}
-function selectBranch(id){const b=BRANCHES.find(x=>x.id==id);if(!b)return;if(S.branchId==id){go('home');return}if(!switchCustomerBranch(id))return;toast('Branch selected: '+b.name);go('home')}
-function switchCustomerBranch(id){if(!BRANCHES.some(b=>b.id==id))return 0;if(S.branchId==id)return 1;if(cart().length&&!confirm('Switching branches will clear your basket. Continue?'))return 0;if(cart().length)S.cart={};S.branchId=id;S.myRes=activeBookingFor(id);S.myTb=null;return 1}
-PG.cust_home=()=>{const sp=S.spec?mi(S.spec.id):mi('m1');return`<div class="g g3">${C('Today’s special '+sp.e,`<div class="tile">${sp.e}</div><b>${sp.n}</b> ${S.spec?`<span class="tag r">${S.spec.off}% off</span>`:''}<div class="mut">${S.spec?esc(S.spec.note):sp.d}</div><button class="b t" style="margin-top:8px" onclick="cq('${sp.id}',1)">Add to basket</button>`)}${C('Treat points 🎁',`<b style="font:700 34px Fredoka">${S.pts}</b> pts<div class="bw" style="grid-template-columns:1fr"><div class="bar" style="width:${Math.min(100,S.pts/5)}%;background:var(--mint)"></div></div><div class="mut">${S.pts>=500?'Gold diner!':S.pts>=250?'Silver diner. '+(500-S.pts)+' pts to Gold':'Bronze diner. '+(250-S.pts)+' pts to Silver'}</div><button class="b m s" onclick="go('rewards')">Spin and redeem</button>`)}${C('Quick bites',`<div class="row">${[['menu','🍽️ Order'],['reserve','📅 Reserve'],['table','🪑 My table'],['orders','🛵 Track']].map(([k,l])=>`<button class="b" onclick="go('${k}')">${l}</button>`).join('')}</div>${S.myRes?`<p>Booking <b>${S.myRes.id}</b> at ${S.myRes.slot} for ${S.myRes.g}</p>`:'<p class="mut">No booking yet</p>'}`)}</div>
-<h2 style="margin-top:20px">Offers for you</h2><div class="g">${S.cp.filter(c=>c.on).map(c=>`<div class="card" style="background:var(--mus);color:var(--dk)"><b style="font:700 22px Fredoka">${c.c}</b><div>${c.d}</div></div>`).join('')}</div><h2 style="margin-top:20px">Trending now 🔥</h2><div class="g">${[...S.menu].sort((a,b)=>b.sold-a.sold).slice(0,4).map(mcard).join('')}</div>`};
-function mcard(m){const q=(S.cart[m.id]||{}).q||0,f=S.fav.includes(m.id);return`<div class="card" style="${m.av?'':'opacity:.55'}"><div class="tile ${m.v?'v':''}">${m.e}</div><div class="row sp"><h3 style="margin:0"><span class="veg ${m.v?'':'n'}"></span>${m.n}</h3><button class="b s w" aria-label="Favourite" onclick="fv('${m.id}')">${f?'💖':'🤍'}</button></div><div class="mut">${m.d}</div><div class="row sp" style="margin:6px 0"><b>${rs(m.p)}</b><span class="tag y">⭐ ${m.rt}</span><span class="mut">${m.pr} min</span></div>${m.av?`<div class="row sp"><button class="b t s" onclick="cq('${m.id}',1)">Add +</button>${q?`<span class="row"><button class="b s" onclick="cq('${m.id}',-1)">-</button><b>${q}</b></span>`:''}</div>`:'<span class="tag r">Sold out today</span>'}</div>`}
-const fv=id=>{S.fav=S.fav.includes(id)?S.fav.filter(x=>x!=id):[...S.fav,id];S.anim=0;rd()};
-PG.cust_menu=()=>{let L=S.menu.filter(m=>(S.cat=='All'||m.cat==S.cat)&&(!S.vo||m.v)&&(!S.q||m.n.toLowerCase().includes(S.q.toLowerCase())));L.sort((a,b)=>S.sort=='pop'?b.sold-a.sold:S.sort=='lo'?a.p-b.p:S.sort=='hi'?b.p-a.p:a.pr-b.pr);return`<div class="row" style="margin-bottom:12px"><input id="mq" placeholder="Search dishes" value="${esc(S.q)}" oninput="S.q=this.value;S.anim=0;rd();$('#mq').focus();$('#mq').setSelectionRange(99,99)"><select onchange="S.sort=this.value;S.anim=0;rd()">${[['pop','Most loved'],['lo','Price low'],['hi','Price high'],['fast','Quickest']].map(([k,l])=>`<option value="${k}" ${S.sort==k?'selected':''}>${l}</option>`).join('')}</select><span class="chip ${S.vo?'on':''}" role="button" tabindex="0" onclick="S.vo=!S.vo;S.anim=0;rd()">🌱 Veg only</span></div><div class="row" style="margin-bottom:14px">${['All',...new Set(S.menu.map(m=>m.cat))].map(c=>`<span class="chip ${S.cat==c?'on':''}" role="button" tabindex="0" onclick="S.cat='${c}';S.anim=0;rd()">${c}</span>`).join('')}</div><div class="g">${L.map(mcard).join('')||'<p>No dishes match. Try another search!</p>'}</div>`};
-const SL=(()=>{let a=[];for(let m=720;m<=1290;m+=30)a.push(pad(Math.floor(m/60))+':'+pad(m%60));return a})();
-const seed={'13:00':7,'13:30':5,'20:00':8,'20:30':4,'19:30':6};const left=s=>Math.max(0,10-(seed[s]||0)-S.res.filter(r=>(r.branchId||'handewadi')==S.branchId&&r.slot==s&&r.st=='Booked').length);
-PG.cust_reserve=()=>{const r=S.myRes,g=S.lastRes||{g:2,slot:null,seat:'Indoor',occ:''};return`<div class="card" style="margin-bottom:12px"><b>Reserve at ${esc(branch(S.branchId).name)}</b> · ${esc(branch(S.branchId).address)} · ${esc(branch(S.branchId).hours)}</div><div class="g g3">${C('Pick your slot 📅',`<div class="row" style="margin-bottom:8px">Guests <button class="b s" onclick="rg(-1)">-</button><b>${g.g}</b><button class="b s" onclick="rg(1)">+</button><select onchange="S.lastRes.seat=this.value">${['Indoor','Outdoor','Family','Group'].map(o=>`<option ${g.seat==o?'selected':''}>${o}</option>`).join('')}</select><select onchange="S.lastRes.occ=this.value"><option value="">Occasion?</option>${['Birthday 🎂','Anniversary 💕','Family lunch','Business'].map(o=>`<option ${g.occ==o?'selected':''}>${o}</option>`).join('')}</select></div><div class="row">${SL.map(s=>`<button class="b s ${g.slot==s?'t':'w'}" ${left(s)?'':'disabled'} onclick="S.lastRes.slot='${s}';S.anim=0;rd()">${s}<br><small>${left(s)?left(s)+' left':'Full'}</small></button>`).join('')}</div><p class="mut">Full slot? <button class="b s" onclick="S.wl.push({n:S.name,g:${g.g},branchId:S.branchId});toast('You are on the waitlist!')">Join waitlist</button></p>`)}
-${C('Confirm 💳',`<div>Advance (${S.set.adv}% of ₹${g.g*350} estimate): <b>${rs(g.g*350*S.set.adv/100)}</b></div><p class="mut">Free cancellation before your day. Late cancel keeps 50%. Grace period ${S.set.grace} min.</p>${branch(S.branchId).status!='Open'?'<div class="tag r">This branch is temporarily closed.</div>':''}<button class="b t big" ${g.slot&&!S.busy&&branch(S.branchId).status=='Open'?'':'disabled'} onclick="book()">${S.busy?'Verifying payment...':'Pay and book'}</button>`)}
-${r&&r.st=='Booked'?C('Your booking 🎟️',`<div class="q">${qr(r.tok)}</div><b>${r.id}</b> · ${esc(branch(r.branchId||'handewadi').name)} · ${r.slot}, ${r.g} guests, ${r.seat}${r.occ?', '+r.occ:''}<div class="mut">Show this demo QR at reception.</div><div class="row" style="margin-top:8px"><button class="b m s" onclick="S.ot='pre';go('menu')">Pre-order food</button><button class="b s w" onclick="S.myRes.st='Cancelled';S.myRes=null;rd()">Cancel</button></div>`):''}</div>`};
-const rg=d=>{S.lastRes=S.lastRes||{g:2,slot:null,seat:'Indoor',occ:''};S.lastRes.g=Math.max(1,Math.min(10,S.lastRes.g+d));S.anim=0;rd()};
-function book(){if(branch(S.branchId).status!='Open')return toast('This branch is temporarily closed');const g=S.lastRes;S.busy=1;rd();setTimeout(()=>{S.busy=0;const r={id:'R'+S.rn++,branchId:S.branchId,who:S.name,slot:g.slot,g:g.g,seat:g.seat,occ:g.occ,st:'Booked',tok:uid(),me:1};S.res.push(r);S.myRes=r;S.pays.push({id:'pay_'+uid().slice(0,6),amt:g.g*350*S.set.adv/100,bid:r.id,branchId:S.branchId});nt('staff','New booking '+r.id+' · '+branch(S.branchId).name+' at '+r.slot);lg('Booking '+r.id+' confirmed at '+branch(S.branchId).name);boom();S.anim=1;rd();toast('Table booked at '+branch(S.branchId).name+'! 🎉')},1000)}
-const STG=[['🧾','Received'],['👍','Accepted'],['🍳','Cooking'],['🛎️','Ready'],['😋','Served']],SI={Scheduled:-1,New:0,Accepted:1,Preparing:2,Ready:3,Served:4};
-PG.cust_orders=()=>{const o=mine().slice().reverse();return o.map(x=>`<div class="card" style="margin-bottom:14px"><div class="row sp"><b>Order #${x.id} ${x.rush?'🏃':''}</b><span class="tag ${x.st=='Served'?'g1':'y'}">${x.st=='Scheduled'?'Held until you arrive':x.st}</span></div><div class="mut">${esc(branch(x.branchId||'handewadi').name)} · ${x.items.map(i=>i.q+' x '+mi(i.id).e+' '+mi(i.id).n).join(', ')} | ${rs(osub(x))}</div><div class="track">${STG.map(([e,l],i)=>`<div class="stp ${i<SI[x.st]?'d':i==SI[x.st]?'c':''}"><i>${e}</i>${l}</div>`).join('')}</div>${x.st!='Served'&&x.st!='Scheduled'?`<div class="mut">Estimated ready in about ${Math.max(2,Math.max(...x.items.map(i=>mi(i.id).pr))-Math.floor((Date.now()-x.t)/6e4))} min</div>`:''}<button class="b s w" onclick="again(${x.id})">Order again</button></div>`).join('')||C('No orders yet',`<p>Your tracker will light up here.</p><button class="b t" onclick="go('menu')">Browse the menu</button>`)+`<h2>Notifications</h2>`+S.nt.filter(n=>n.to=='cust').map(n=>`<div class="mut">${n.m}</div>`).join('')};
-function bill(){const os=S.myTb?unpaid(S.myTb):[],s=os.reduce((a,o)=>a+osub(o),0),c=S.cpn,d=c?(c.t=='p'?s*c.v/100:c.v):0,rd_=S.redeem?Math.min(S.pts/10,s*.2):0,g=(s-d-rd_)*S.set.gst/100,t=s-d-rd_+g+S.tip;return{os,s,d,rd:rd_,g,t}}
-PG.cust_table=()=>{if(!S.myTb)return C('Scan your table QR 📷',`<p>At the restaurant? Pick your table to start a session.</p><select id="ctb2"><option value="">Choose table</option>${branchTables().filter(t=>t.st=='Free').map(t=>`<option>${t.id}</option>`).join('')}</select> <button class="b t" onclick="const v=val('ctb2');if(v){S.myTb=v;tbl(v).st='Busy';lg('Table '+v+' QR session');rd()}">Open session</button>`)+(S.rc?C('Receipt 🎉',`<div>Paid ${rs(S.rc.t)} at ${S.rc.at}</div><div class="mut">Ref ${S.rc.ref}. You earned ${S.rc.pts} points and a free spin!</div>`):'');
-const b=bill();return`<div class="g g3">${C('Table '+S.myTb+' service 🛎️',`<div class="row">${[['💧','Water'],['🙋','Call waiter'],['🧑‍💼','Manager'],['🧾','Bill please']].map(([e,l])=>`<button class="b" onclick="S.reqs.push({id:Date.now(),branchId:S.branchId,tb:S.myTb,r:'${l}',done:0});nt('staff','${S.myTb}: ${l}');toast('${l} requested')">${e} ${l}</button>`).join('')}</div><button class="b m" style="margin-top:10px" onclick="go('menu')">Order more</button>`)}
-${C('Your bill 🧾',b.os.flatMap(o=>o.items).map(i=>`<div class="row sp"><span>${i.q} x ${mi(i.id).n}</span><span>${rs(mi(i.id).p*i.q)}</span></div>`).join('')+`<hr><div class="row sp"><span>Subtotal</span><span>${rs(b.s)}</span></div>${b.d?`<div class="row sp"><span>Coupon ${S.cpn.c}</span><span>-${rs(b.d)}</span></div>`:''}${b.rd?`<div class="row sp"><span>Points</span><span>-${rs(b.rd)}</span></div>`:''}<div class="row sp"><span>GST ${S.set.gst}%</span><span>${rs(b.g)}</span></div>${S.tip?`<div class="row sp"><span>Tip</span><span>${rs(S.tip)}</span></div>`:''}<div class="row sp"><b>Total</b><b>${rs(b.t)}</b></div><div class="row sp"><span>Split ${S.split} ways</span><b>${rs(b.t/S.split)} each</b></div>`)}
-${C('Make it sweeter 🍭',`<div class="row"><input id="cc" placeholder="Coupon code" style="width:130px"><button class="b s" onclick="const c=S.cp.find(x=>x.on&&x.c==val('cc').toUpperCase());if(c&&bill().s>=c.min){S.cpn=c;toast('Coupon applied!')}else toast('Code not valid for this bill');rd()">Apply</button></div><label class="row"><input type="checkbox" ${S.redeem?'checked':''} onchange="S.redeem=this.checked;rd()"> Use my ${S.pts} points</label><div class="row">Tip ${[0,20,50,100].map(v=>`<span class="chip ${S.tip==v?'on':''}" role="button" tabindex="0" onclick="S.tip=${v};rd()">${v?rs(v):'None'}</span>`).join('')}</div><div class="row">Split <button class="b s" onclick="S.split=Math.max(1,S.split-1);rd()">-</button><b>${S.split}</b><button class="b s" onclick="S.split++;rd()">+</button></div><button class="b t big" style="width:100%;margin-top:8px" ${b.t&&!S.busy?'':'disabled'} onclick="pay()">${S.busy?'Verifying UPI...':'Pay '+rs(b.t)+' via UPI'}</button>`)}${S.rc?C('Receipt 🎉',`<div>Paid ${rs(S.rc.t)} on ${S.rc.at}</div><div class="mut">Ref ${S.rc.ref}. You earned ${S.rc.pts} points and a free spin!</div>`):''}</div>`};
-function pay(){const b=bill();S.busy=1;rd();setTimeout(()=>{S.busy=0;b.os.forEach(o=>o.paid=1);const p=Math.floor(b.t/10);S.pts+=p;S.spins++;S.pays.push({id:'pay_'+uid().slice(0,6),amt:b.t,bid:S.myTb,branchId:S.branchId});S.rc={t:b.t,at:now(),ref:uid().slice(0,8),pts:p};tbl(S.myTb).st='Bill';nt('staff','Table '+S.myTb+' at '+branch(S.branchId).name+' paid '+rs(b.t));lg('Table '+S.myTb+' paid '+rs(b.t));if(S.redeem)S.pts-=Math.round(b.rd*10);S.cpn=null;S.redeem=0;S.tip=0;S.myTb=null;boom();rd();toast('Payment verified. Thank you!')},1100)}
-const PRZ=['+10 points','₹50 off next bill','Free Solkadhi','5% off','+100 points','Sweet hug (no prize)'];
-PG.cust_rewards=()=>`<div class="g g3">${C('Spin and win 🎡',`<div class="wp">🔻</div><div class="wheel" id="wh" style="transform:rotate(${S.rot}deg)"></div><div class="row" style="justify-content:center"><button class="b t big" ${S.spins>0&&!S.busy?'':'disabled'} onclick="spin()">Spin (${S.spins} left)</button></div><div class="mut" style="text-align:center">Pay a bill to earn more spins.</div>`)}${C('Wallet 👛',`<b style="font:700 32px Fredoka">${S.pts} pts</b><div class="mut">Every ₹10 spent gives 1 point. 10 points = ₹1.</div><hr>${S.cp.filter(c=>c.on).map(c=>`<div class="row sp"><b>${c.c}</b><span class="mut">${c.d}</span></div>`).join('')}`)}${C('Invite friends 💌',`<div>Your code: <b>${S.name.toUpperCase().slice(0,5)}50</b></div><div class="mut">Friends get ₹50 off, you get 100 points.</div><button class="b m" onclick="navigator.clipboard&&navigator.clipboard.writeText('${S.name.toUpperCase().slice(0,5)}50');toast('Copied!')">Copy code</button>`)}</div>`;
-function spin(){S.spins--;S.busy=1;const i=Math.floor(Math.random()*6);S.rot+=1800+(360-i*60-30);$('#wh').style.transform='rotate('+S.rot+'deg)';setTimeout(()=>{S.busy=0;if(i==0)S.pts+=10;if(i==4)S.pts+=100;if(i==1)S.cp.push({c:'SPIN50',d:'₹50 off bills above ₹300',t:'f',v:50,min:300,on:1});boom();rd();toast('You won: '+PRZ[i])},3100)}
-PG.cust_favs=()=>`<div class="g">${S.fav.map(mi).filter(Boolean).map(mcard).join('')||'<p>Tap the 🤍 on any dish to save it here.</p>'}</div>`;
-PG.cust_reviews=()=>`<div class="g g3">${C('Rate your visit ⭐',`<div class="row">${[1,2,3,4,5].map(n=>`<button class="b s ${S.stars>=n?'t':'w'}" onclick="S.stars=${n};S.anim=0;rd()">${n}⭐</button>`).join('')}</div><div class="row" style="margin:8px 0">${['Food','Service','Cleanliness','Ambience'].map(t=>`<span class="chip ${S.tags.includes(t)?'on':''}" role="button" tabindex="0" onclick="S.tags=S.tags.includes('${t}')?S.tags.filter(x=>x!='${t}'):[...S.tags,'${t}'];S.anim=0;rd()">${t}</span>`).join('')}</div><textarea id="rvt" placeholder="Tell us what you loved" style="width:100%"></textarea><button class="b t" style="margin-top:8px" onclick="S.rv.unshift({n:S.name,s:S.stars,m:esc(val('rvt'))+(S.tags.length?' ['+S.tags.join(', ')+']':''),r:'',hide:0});S.pts+=20;toast('Thanks! +20 points');rd()">Post review</button>`)}${C('What diners say',S.rv.filter(r=>!r.hide).map(r=>`<div style="margin-bottom:8px"><b>${esc(r.n)}</b> ${'⭐'.repeat(r.s)}<div>${r.m}</div>${r.r?`<div class="mut">Reply: ${esc(r.r)}</div>`:''}</div>`).join(''))}</div>`;
-PG.cust_profile=()=>`<div class="g g3">${C('About me 🙂',`<div class="row" style="margin-bottom:8px">Phone <input value="${S.prof.phone}" onchange="S.prof.phone=this.value"></div><div class="row" style="margin-bottom:8px">Diet <select onchange="S.prof.diet=this.value">${['Non-veg','Veg','Jain','Eggetarian'].map(o=>`<option ${S.prof.diet==o?'selected':''}>${o}</option>`).join('')}</select></div><div class="row">Allergies <input value="${S.prof.allergy}" onchange="S.prof.allergy=this.value"></div>`)}${C('History 📜',`<div>${mine().length} orders, ${S.res.filter(r=>r.me).length} bookings, ${S.pts} points</div>${S.pays.slice(-4).map(p=>`<div class="mut">${p.id} ${rs(p.amt)}</div>`).join('')}`)}${C('Notifications 🔔',['Order updates','Offers and deals','Booking reminders'].map(n=>`<label class="row"><input type="checkbox" checked> ${n}</label>`).join(''))}</div>`;
-/* ---------- chef ---------- */
-const NX={Scheduled:['New','Release now'],New:['Accepted','Accept'],Accepted:['Preparing','Start cooking'],Preparing:['Ready','Mark ready']};
-const adv=id=>{const o=S.orders.find(x=>x.id==id);o.st=NX[o.st][0];if(o.st=='New')o.t=Date.now();if(o.who=='me')nt('cust','Order #'+id+' is '+o.st);if(o.st=='Ready')nt('staff','Order #'+id+' ready for '+(o.tb||'arrival'));lg('Order #'+id+' '+o.st);S.anim=0;rd()};
-PG.chef_board=()=>`<div class="card" style="margin-bottom:12px"><b>Kitchen branch:</b> ${esc(branch(S.branchId).name)} · Orders are filtered to this branch.</div><div class="g" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">${['Scheduled','New','Accepted','Preparing','Ready'].map(c=>`<div><h3>${c=='Scheduled'?'Pre-orders held ⏰':c}</h3>${S.orders.filter(o=>(o.branchId||'handewadi')==S.branchId&&o.st==c).map(o=>{const el=Math.floor((Date.now()-o.t)/6e4),mp=Math.max(...o.items.map(i=>mi(i.id).pr)),late=c!='Scheduled'&&c!='Ready'&&el>mp,r=S.res.find(x=>x.id==o.res);return`<div class="card ki ${late?'late':''} ${o.rush?'rush':''}"><b>#${o.id}</b> ${o.tb?'Table '+o.tb:'Arriving '+(r?r.slot:'')} ${o.rush?'<span class="tag r">Rush</span>':''}${late?'<span class="tag r">Late</span>':''}${o.items.map(i=>`<div>${i.q} x ${mi(i.id).e} ${mi(i.id).n} ${i.sp?'<i>('+i.sp+')</i>':''}</div>`).join('')}${o.note?`<div class="tag y">📝 ${o.note}</div>`:''}<div class="mut">${c=='Scheduled'?'Start at '+(r?fmm(+r.slot.slice(0,2)*60+ +r.slot.slice(3)-mp):'-'):el+' min, longest dish '+mp+' min'}</div>${NX[c]?`<button class="b t" style="width:100%;margin-top:6px" onclick="adv(${o.id})">${NX[c][1]}</button><div class="row" style="margin-top:6px"><select onchange="lg('Order #${o.id} to '+this.value)">${['Tandoor','Gravy','Grill','Cold'].map(s=>`<option>${s}</option>`).join('')}</select><button class="b s w" onclick="nt('cust','Order #${o.id} is delayed about 10 min');toast('Customer told about the delay')">Delay</button></div>`:'<div class="tag g1">Waiting for waiter</div>'}</div>`}).join('')||'<div class="mut">All clear</div>'}</div>`).join('')}</div>`;
-PG.chef_prep=()=>{const a={};S.orders.filter(o=>(o.branchId||'handewadi')==S.branchId&&['Scheduled','New','Accepted','Preparing'].includes(o.st)).forEach(o=>o.items.forEach(i=>a[mi(i.id).e+' '+mi(i.id).n]=(a[mi(i.id).e+' '+mi(i.id).n]||0)+i.q));const m=S.ing.m||'m1';return`<div class="g g3">${C('Batch prep 🥘',BR(Object.entries(a))||'Nothing queued')}${C('Mise en place ✅',S.chk.map((c,i)=>`<label class="row"><input type="checkbox" ${c[1]?'checked':''} onchange="S.chk[${i}][1]=this.checked?1:0"> ${c[0]}</label>`).join('')+`<div class="mut">${S.chk.filter(c=>c[1]).length}/${S.chk.length} done</div>`)}${C('Recipe card 📖',`<select onchange="S.ing.m=this.value;S.anim=0;rd()">${S.menu.map(x=>`<option value="${x.id}" ${m==x.id?'selected':''}>${x.n}</option>`).join('')}</select><p><b>${mi(m).n}</b>: ${mi(m).d}. Prep ${mi(m).pr} min.</p><ol><li>Marinate with house masala</li><li>Slow cook until tender</li><li>Rest, plate, garnish</li></ol>`)}</div>`};
-PG.chef_stock=()=>`<div class="g g3">${C('Dish availability 🍽️',S.menu.map(m=>`<label class="row sp"><span>${m.e} ${m.n}</span><input type="checkbox" ${m.av?'checked':''} onchange="mi('${m.id}').av=this.checked?1:0;lg('${m.n} '+(this.checked?'on':'sold out'))"></label>`).join(''))}${C('Ingredients 📦',S.inv.map((x,i)=>`<div class="row sp"><span>${x[0]} ${x[1]<x[3]?'<span class="tag r">Low</span>':''}</span><b>${x[1]} ${x[2]}</b><button class="b s" onclick="nt('admin','Chef requests restock: ${x[0]}');toast('Restock requested')">Restock</button></div>`).join(''))}</div>`;
-PG.chef_specials=()=>`${C('Set today’s special ✨',`<div class="row"><select id="sp1">${S.menu.map(m=>`<option value="${m.id}">${m.n}</option>`).join('')}</select><input id="sp2" type="number" placeholder="% off" style="width:90px"><input id="sp3" placeholder="Chef’s note"><button class="b t" onclick="S.spec={id:val('sp1'),off:+val('sp2')||0,note:esc(val('sp3'))};lg('Special set');toast('Customers can see it now!')">Publish</button></div>${S.spec?`<p>Live: <b>${mi(S.spec.id).n}</b> ${S.spec.off}% off. ${S.spec.note}</p><button class="b s w" onclick="S.spec=null;rd()">Remove</button>`:''}`)}`;
-PG.chef_stats=()=>{const branchOrders=S.orders.filter(o=>(o.branchId||'handewadi')==S.branchId),d=branchOrders.filter(o=>o.st=='Served').length;return`<div class="g">${K('Orders in kitchen',branchOrders.filter(o=>['New','Accepted','Preparing'].includes(o.st)).length,'🔥')}${K('Served',d,'🛎️')}${K('On-time rate','92%','⏱️')}${K('Avg prep','24 min','🍳')}</div><div style="margin-top:14px">${C('Top dishes',BR([...S.menu].sort((a,b)=>b.sold-a.sold).slice(0,6).map(m=>[m.n,m.sold])))}</div>`};
-/* ---------- staff ---------- */
-PG.staff_floor=()=>`<div class="tb">${branchTables().map(t=>`<div class="tt ${t.st}"><span class="em">${{Free:'🪑',Busy:'🍽️',Reserved:'📌',Cleaning:'🧽',Bill:'💳'}[t.st]}</span><b>${t.id}</b> <small>seats ${t.cap}</small><div>${t.st}</div><select onchange="tbl('${t.id}').st=this.value;S.anim=0;rd()">${['Free','Reserved','Busy','Bill','Cleaning'].map(s=>`<option ${t.st==s?'selected':''}>${s}</option>`).join('')}</select></div>`).join('')}</div>`;
-PG.staff_reqs=()=>C('Guest requests · '+esc(branch(S.branchId).name)+' 🔔',S.reqs.filter(r=>(r.branchId||'handewadi')==S.branchId).map(r=>`<div class="row sp"><span>${r.tb}: ${r.r}</span>${r.done?'<span class="tag g1">Done</span>':`<button class="b s m" onclick="S.reqs.find(x=>x.id==${r.id}).done=1;S.anim=0;rd()">Done</button>`}</div>`).join('')||'No requests');
-PG.staff_checkin=()=>`<div class="g g3">${C('Scan token 📲',`<div class="mut">Verify a booking for ${esc(branch(S.branchId).name)}.</div><div class="row"><input id="tk" placeholder="Booking token"><button class="b t" onclick="const r=S.res.find(x=>x.tok==val('tk').trim());if(!r)toast('Invalid QR');else if((r.branchId||'handewadi')!=S.branchId)toast('This booking belongs to '+branch(r.branchId||'handewadi').name);else if(r.st=='Seated')toast('Duplicate QR: already seated');else seat(r.id)">Verify</button></div>`)}${C('Expected arrivals',S.res.filter(r=>(r.branchId||'handewadi')==S.branchId&&r.st=='Booked').map(r=>`<div class="row sp"><span>${r.id} ${esc(r.who)}, ${r.slot}, ${r.g} guests</span><button class="b s m" onclick="seat('${r.id}')">Seat</button></div>`).join('')||'None')}</div>`;
-function seat(id){const r=S.res.find(x=>x.id==id);if(!r)return;if((r.branchId||'handewadi')!=S.branchId)return toast('Switch to '+branch(r.branchId||'handewadi').name+' to seat this booking');const t=branchTables().find(t=>['Free','Reserved'].includes(t.st)&&t.cap>=r.g);if(!t)return toast('No table fits. Use the waitlist');r.st='Seated';t.st='Busy';S.orders.filter(o=>o.res==id).forEach(o=>o.tb=t.id);if(r.me){S.myTb=t.id;nt('cust','Welcome! Your table is '+t.id)}nt('chef','Booking '+id+' arrived at '+t.id);lg(id+' seated at '+t.id);toast('Seated at '+t.id);S.anim=0;rd()}
-PG.staff_walkin=()=>`<div class="g g3">${C('Walk-in · '+esc(branch(S.branchId).name)+' 🚶',`<div class="row"><input id="wn" placeholder="Name"><input id="wg" type="number" value="2" min="1" style="width:70px"><button class="b t" onclick="walk()">Seat</button></div>`)}${C('Waitlist ⏳',S.wl.map((w,i)=>({w,i})).filter(x=>(x.w.branchId||'handewadi')==S.branchId).map(({w,i})=>`<div class="row sp"><span>${esc(w.n)} (${w.g})</span><span><button class="b s m" onclick="const t=branchTables().find(t=>t.st=='Free'&&t.cap>=S.wl[${i}].g);if(t){t.st='Busy';S.wl.splice(${i},1);toast('Seated at '+t.id);rd()}else toast('No table yet')">Seat</button> <button class="b s w" onclick="S.wl.splice(${i},1);rd()">X</button></span></div>`).join('')||'Nobody waiting')}</div>`;
-function walk(){const g=+val('wg')||2,n=esc(val('wn')||'Walk-in'),t=branchTables().find(t=>t.st=='Free'&&t.cap>=g);if(t){t.st='Busy';toast(n+' seated at '+t.id)}else{S.wl.push({n,g,branchId:S.branchId});toast('Added to waitlist')}rd()}
-PG.staff_take=()=>{const tb=S.tk||'';return C('Take an order ✍️',`<div class="mut">Branch: ${esc(branch(S.branchId).name)}</div><select onchange="S.tk=this.value;S.anim=0;rd()"><option value="">Table</option>${branchTables().filter(t=>t.st=='Busy').map(t=>`<option ${tb==t.id?'selected':''}>${t.id}</option>`).join('')}</select><div class="row" style="margin:10px 0">${S.menu.filter(m=>m.av).map(m=>`<button class="b s w" onclick="S.sc=S.sc||{};S.sc['${m.id}']=(S.sc['${m.id}']||0)+1;S.anim=0;rd()">${m.e} ${m.n} ${(S.sc||{})[m.id]||''}</button>`).join('')}</div><button class="b t" onclick="const it=Object.entries(S.sc||{}).map(([id,q])=>({id,q}));if(!S.tk||!it.length)return toast('Pick table and dishes');S.orders.push({id:S.on++,branchId:S.branchId,tb:S.tk,who:'Staff',items:it,st:'New',t:Date.now()});S.sc={};nt('chef','New order from staff at '+branch(S.branchId).name);toast('Sent to '+branch(S.branchId).name+' kitchen');rd()">Send to kitchen</button>`)};
-PG.staff_serve=()=>C('Ready to serve · '+esc(branch(S.branchId).name)+' 🍛',S.orders.filter(o=>(o.branchId||'handewadi')==S.branchId&&o.st=='Ready').map(o=>`<div class="row sp"><span>#${o.id} to ${o.tb||'arrival'}: ${o.items.map(i=>i.q+' x '+mi(i.id).n).join(', ')}</span><button class="b s m" onclick="S.orders.find(x=>x.id==${o.id}).st='Served';if('${o.who}'=='me')nt('cust','Order #${o.id} served. Enjoy!');S.anim=0;rd()">Delivered</button></div>`).join('')||'Nothing waiting');
-PG.staff_billing=()=>C('Billing 💳',branchTables().filter(t=>unpaid(t.id).length).map(t=>{const s=unpaid(t.id).reduce((a,o)=>a+osub(o),0),T_=s*(1+S.set.gst/100);return`<div class="row sp"><span><b>${t.id}</b> ${rs(s)} + GST = <b>${rs(T_)}</b></span><span><button class="b s m" onclick="collect('${t.id}',${T_},'Cash')">Cash</button> <button class="b s" onclick="collect('${t.id}',${T_},'UPI')">UPI</button></span></div>`}).join('')||'No open bills');
-function collect(t,a,m){unpaid(t).forEach(o=>o.paid=1);S.pays.push({id:'pay_'+uid().slice(0,6),amt:a,bid:t,branchId:S.branchId});tbl(t).st='Cleaning';lg(t+' at '+branch(S.branchId).name+' paid '+rs(a)+' by '+m);toast('Collected '+rs(a));rd()}
-PG.staff_tasks=()=>`<div class="g g3">${C('Tables to clean 🧽',branchTables().filter(t=>t.st=='Cleaning'||t.st=='Bill').map(t=>`<div class="row sp"><span>${t.id}</span><button class="b s m" onclick="tbl('${t.id}').st='Free';rd()">Clean</button></div>`).join('')||'All sparkling ✨')}${C('Daily checklist',S.tasks.map((c,i)=>`<label class="row"><input type="checkbox" ${c[1]?'checked':''} onchange="S.tasks[${i}][1]=this.checked?1:0"> ${c[0]}</label>`).join(''))}</div>`;
-PG.staff_shift=()=>{const h=S.sh;return`<div class="g g3">${C('Time clock ⏱️',h.in?`<p>On shift since ${h.since}</p><button class="b t" onclick="S.sh.in=0;toast('Clocked out');rd()">Clock out</button> <button class="b" onclick="S.sh.brk=!S.sh.brk;rd()">${h.brk?'End break':'Start break'}</button>`:`<button class="b m big" onclick="S.sh.in=1;S.sh.since=now();rd()">Clock in</button>`)}${C('Tips jar 💰',`<b style="font:700 30px Fredoka">${rs(h.tips.reduce((a,b)=>a+b,0))}</b><div class="row"><input id="tip" type="number" placeholder="Amount" style="width:100px"><button class="b s" onclick="S.sh.tips.push(+val('tip')||0);rd()">Add tip</button></div>`)}${C('My tasks today',`<div>${S.tasks.filter(t=>t[1]).length}/${S.tasks.length} checklist done</div><div>${S.reqs.filter(r=>r.done).length} requests handled</div>`)}</div>`};
-PG.staff_notes=()=>`${C('Shift handover 📒',`<div class="row"><input id="nn" placeholder="Leave a note" style="flex:1"><button class="b t" onclick="S.notes.unshift({t:now(),m:esc(val('nn'))});rd()">Post</button></div>${S.notes.map(n=>`<div style="margin-top:8px"><span class="tag">${n.t}</span> ${n.m}</div>`).join('')}`)}`;
-/* ---------- admin ---------- */
-const rev=()=>S.pays.reduce((a,p)=>a+p.amt,0);
-const cleanText=x=>String(x||'').trim().replace(/[<>]/g,''),seedTables=()=>[2,2,4,4,4,6,6,8,2,4].map((cap,i)=>({id:'T'+(i+1),cap,st:'Free'}));
-function addBranch(){const name=cleanText(val('bn')),city=cleanText(val('bc')),address=cleanText(val('ba'))||`${cleanText(val('bl'))||name}, ${city}, Maharashtra`;if(!name||!city)return toast('Enter a branch name and city');if(BRANCHES.some(b=>b.name.toLowerCase()==name.toLowerCase()))return toast('A branch with that name already exists');const id=(name.toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'')||'branch')+'-'+Date.now().toString(36).slice(-4);const b={id,name,city,address,phone:cleanText(val('bp'))||'Not set',hours:cleanText(val('bh'))||'Hours not set',cuisine:cleanText(val('bcu'))||'Maharashtrian',capacity:Math.max(1,+val('bcap')||60),parking:val('bpark')||'Not set',status:val('bstatus')||'Open'};BRANCHES.push(b);S.tablesByBranch[id]=seedTables();lg('Branch added: '+name);toast(name+' added');S.anim=0;rd()}
-function editBranch(id){const b=branch(id);S.editBranchId=id;S.anim=0;rd();for(const [key,value] of Object.entries({bn:b.name,bc:b.city,ba:b.address,bp:b.phone,bh:b.hours,bcu:b.cuisine,bcap:b.capacity,bpark:b.parking,bstatus:b.status})){const e=$('#'+key);if(e)e.value=value}$('#bn')?.focus()}
-function saveBranch(){const b=BRANCHES.find(x=>x.id==S.editBranchId);if(!b)return;const name=cleanText(val('bn')),city=cleanText(val('bc'));if(!name||!city)return toast('Enter a branch name and city');if(BRANCHES.some(x=>x.id!=b.id&&x.name.toLowerCase()==name.toLowerCase()))return toast('A branch with that name already exists');Object.assign(b,{name,city,address:cleanText(val('ba'))||`${name}, ${city}, Maharashtra`,phone:cleanText(val('bp'))||'Not set',hours:cleanText(val('bh'))||'Hours not set',cuisine:cleanText(val('bcu'))||'Maharashtrian',capacity:Math.max(1,+val('bcap')||60),parking:val('bpark')||'Not set',status:val('bstatus')||'Open'});lg('Branch updated: '+name);S.editBranchId=null;toast('Branch details saved');rd()}
-function cancelBranchEdit(){S.editBranchId=null;rd()}
-function removeBranch(id){if(BRANCHES.length<=1)return toast('Keep at least one branch active');const b=BRANCHES.find(x=>x.id==id);if(!b)return;if(!confirm(`Remove ${b.name} and its sample branch orders, bookings and table data?`))return;BRANCHES.splice(BRANCHES.indexOf(b),1);delete S.tablesByBranch[id];S.orders=S.orders.filter(o=>(o.branchId||'handewadi')!=id);S.res=S.res.filter(r=>(r.branchId||'handewadi')!=id);S.pays=S.pays.filter(p=>(p.branchId||'handewadi')!=id);if(S.branchId==id){S.branchId=BRANCHES[0].id;S.myTb=null;S.myRes=null;S.cart={}}S.editBranchId=null;lg('Branch removed: '+b.name);toast(b.name+' removed');rd()}
-PG.admin_branches=()=>{const editing=BRANCHES.find(b=>b.id==S.editBranchId),fields=editing||{};return`<div class="card" style="margin-bottom:14px"><div class="row sp"><div><h2 style="margin:0">Branch manager 🏬</h2><div class="mut">Add, update, view and remove restaurant locations. Initial locations and contact details are fictional prototype data.</div></div><span class="tag y">${BRANCHES.length} locations · ${BRANCHES.filter(b=>b.status=='Open').length} open</span></div></div><div class="g g3"><div class="card"><h3>${editing?'Edit branch details':'Add a branch'}</h3><div class="g" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><label>Branch name<input id="bn" placeholder="e.g. Viman Nagar" value="${esc(fields.name||'')}" style="width:100%"></label><label>City<input id="bc" value="${esc(fields.city||'Pune')}" style="width:100%"></label><label>Full address<input id="ba" placeholder="Street, area, city" value="${esc(fields.address||'')}" style="width:100%"></label><label>Phone<input id="bp" placeholder="+91 …" value="${esc(fields.phone||'')}" style="width:100%"></label><label>Opening hours<input id="bh" placeholder="11:00 AM – 11:00 PM" value="${esc(fields.hours||'')}" style="width:100%"></label><label>Cuisine<input id="bcu" value="${esc(fields.cuisine||'Maharashtrian · Non-veg & Veg')}" style="width:100%"></label><label>Seating capacity<input id="bcap" type="number" min="1" value="${fields.capacity||60}" style="width:100%"></label><label>Parking<select id="bpark" style="width:100%">${['Available','Limited','Not available','Not set'].map(x=>`<option ${fields.parking==x?'selected':''}>${x}</option>`).join('')}</select></label><label>Operating status<select id="bstatus" style="width:100%">${['Open','Temporarily closed'].map(x=>`<option ${fields.status==x?'selected':''}>${x}</option>`).join('')}</select></label></div><div class="row" style="margin-top:12px"><button class="b t" onclick="${editing?'saveBranch()':'addBranch()'}">${editing?'Save branch':'Add branch'}</button>${editing?'<button class="b w" onclick="cancelBranchEdit()">Cancel edit</button>':''}</div></div>${C('Branch directory',TB(['Location','Address','Contact','Hours','Cuisine','Seats','Parking','Status','Actions'],BRANCHES.map(b=>[`<b>${esc(b.name)}</b><br>${esc(b.city)}`,esc(b.address),esc(b.phone),esc(b.hours),esc(b.cuisine),b.capacity,esc(b.parking),`<span class="tag ${b.status=='Open'?'g1':'r'}">${esc(b.status)}</span>`,`<button class="b s" onclick="editBranch('${b.id}')">Edit</button> <button class="b s w" onclick="removeBranch('${b.id}')">Remove</button>`])),'')}</div><p class="mut" style="margin-top:12px">Removing a location also removes its prototype-only orders, bookings, payments and table state. At least one branch must remain.</p>`};
-PG.admin_dash=()=>{const m=allBranchMetrics(),busy=BRANCHES.reduce((a,b)=>a+(S.tablesByBranch[b.id]||[]).filter(t=>t.st=='Busy').length,0),tables=BRANCHES.reduce((a,b)=>a+(S.tablesByBranch[b.id]||[]).length,0);return`<div class="card" style="margin-bottom:12px"><b>All-branch view</b> · ${BRANCHES.length} Pune locations · sample prototype figures</div><div class="g">${K('Sample revenue',rs(m.revenue),'💰')}${K('Sample orders',m.orders,'🧾')}${K('Sample bookings',m.bookings,'📅')}${K('Busy tables',busy+'/'+tables,'🪑')}${K('Average rating',(BRANCHES.reduce((a,b)=>a+branchMetrics(b).rating,0)/BRANCHES.length).toFixed(1),'⭐')}${K('Temporarily closed',BRANCHES.filter(b=>b.status!='Open').length,'🔒')}</div><div class="g g3" style="margin-top:14px">${C('Revenue by location · sample',BR(BRANCHES.map(b=>[b.name,branchMetrics(b).revenue])))}${C('All-branch revenue trend · sample',SP([...S.rev7,Math.max(rev(),1)]))}${C('Live activity',S.logs.slice(0,6).map(l=>`<div class="mut">${esc(l)}</div>`).join(''))}</div><button class="b t" style="margin-top:14px" onclick="go('ana')">Open all-branch analytics</button>`};
-PG.admin_book=()=>C('Bookings',TB(['ID','Branch','Guest','Slot','Party','Status',''],S.res.map(r=>[r.id,esc(branch(r.branchId||'handewadi').name),esc(r.who),r.slot,r.g,r.st,r.st=='Booked'?`<button class="b s w" onclick="S.res.find(x=>x.id=='${r.id}').st='Cancelled';lg('${r.id} cancelled by admin');rd()">Cancel</button> <button class="b s" onclick="S.res.find(x=>x.id=='${r.id}').st='No-show';lg('${r.id} no-show');rd()">No-show</button>`:''])));
-PG.admin_menu=()=>`<div class="g g3">${C('Add a dish ➕',`<div class="row"><input id="ae" placeholder="Emoji" style="width:70px"><input id="an" placeholder="Name"><input id="ap" type="number" placeholder="Price" style="width:90px"><input id="ar" type="number" placeholder="Prep min" style="width:90px"><label><input type="checkbox" id="av"> Veg</label><button class="b t" onclick="if(!val('an'))return;S.menu.push({id:'m'+Date.now(),e:val('ae')||'🍽️',n:esc(val('an')),cat:'New',v:$('#av').checked?1:0,p:+val('ap')||100,pr:+val('ar')||15,d:'Fresh from the kitchen',av:1,rt:'4.5',sold:0});lg('Dish added');rd()">Add</button></div>`)}${C('Menu manager',TB(['Dish','Price','Prep','On',''],S.menu.map(m=>[m.e+' '+m.n,`<input type="number" value="${m.p}" style="width:80px" onchange="mi('${m.id}').p=+this.value">`,`<input type="number" value="${m.pr}" style="width:60px" onchange="mi('${m.id}').pr=+this.value">`,`<input type="checkbox" ${m.av?'checked':''} onchange="mi('${m.id}').av=this.checked?1:0">`,`<button class="b s w" onclick="S.menu=S.menu.filter(x=>x.id!='${m.id}');rd()">Delete</button>`])),'')}</div>`;
-PG.admin_team=()=>`<div class="g g3">${C('Team 👥',TB(['Name','Role','Shift','In',''],S.staff.map((s,i)=>[s.n,s.r,s.sh,`<input type="checkbox" ${s.in?'checked':''} onchange="S.staff[${i}].in=this.checked?1:0">`,`<button class="b s w" onclick="S.staff.splice(${i},1);rd()">Remove</button>`])))}${C('Hire ➕',`<div class="row"><input id="sn" placeholder="Name"><select id="sr">${['Waiter','Reception','Chef','Cleaner'].map(r=>`<option>${r}</option>`).join('')}</select><input id="ss" placeholder="Shift" value="11:00-19:00"><button class="b t" onclick="S.staff.push({n:esc(val('sn')||'New hire'),r:val('sr'),sh:val('ss'),in:0});lg('Staff added');rd()">Add</button></div>`)}</div>`;
-PG.admin_inv=()=>C('Inventory 🥬',TB(['Item','Stock','Min','Status',''],S.inv.map((x,i)=>[x[0],`<input type="number" value="${x[1]}" style="width:80px" onchange="S.inv[${i}][1]=+this.value;rd()"> ${x[2]}`,x[3],x[1]<x[3]?'<span class="tag r">Low</span>':'<span class="tag g1">OK</span>',`<button class="b s" onclick="lg('PO raised: ${x[0]}');toast('Purchase order sent')">Order</button>`])));
-PG.admin_offers=()=>`<div class="g g3">${C('New coupon 🏷️',`<div class="row"><input id="oc" placeholder="CODE" style="width:100px"><input id="od" placeholder="Description"><select id="ot"><option value="p">% off</option><option value="f">₹ off</option></select><input id="ov" type="number" placeholder="Value" style="width:80px"><input id="om" type="number" placeholder="Min bill" style="width:90px"><button class="b t" onclick="if(!val('oc'))return;S.cp.push({c:val('oc').toUpperCase(),d:esc(val('od')),t:val('ot'),v:+val('ov')||10,min:+val('om')||0,on:1});lg('Coupon created');rd()">Create</button></div>`)}${C('Active coupons',S.cp.map((c,i)=>`<div class="row sp"><span><b>${c.c}</b> ${c.d}</span><input type="checkbox" ${c.on?'checked':''} onchange="S.cp[${i}].on=this.checked?1:0"></div>`).join(''))}</div>`;
-PG.admin_revs=()=>C('Reviews 💬',S.rv.map((r,i)=>`<div style="margin-bottom:12px"><b>${esc(r.n)}</b> ${'⭐'.repeat(r.s)} ${r.hide?'<span class="tag">Hidden</span>':''}<div>${r.m}</div><div class="row"><input id="rp${i}" placeholder="Reply" value="${esc(r.r)}"><button class="b s" onclick="S.rv[${i}].r=val('rp${i}');toast('Reply posted')">Reply</button><button class="b s w" onclick="S.rv[${i}].hide=!S.rv[${i}].hide;rd()">${r.hide?'Show':'Hide'}</button></div></div>`).join(''));
-PG.admin_crm=()=>C('Customers 🧑‍🤝‍🧑',TB(['Name','Visits','Spend','Tier',''],[...S.cust,[S.name,mine().length,S.pays.reduce((a,p)=>a+p.amt,0)]].map(c=>[esc(c[0]),c[1],rs(c[2]),c[2]>5000?'Gold':c[2]>2500?'Silver':'Bronze',`<button class="b s" onclick="nt('cust','Special offer from Shauryawada: use WADA20');toast('Offer sent')">Send offer</button>`])));
-PG.admin_ana=()=>{const metrics=BRANCHES.map(b=>({b,...branchMetrics(b)})),tot=allBranchMetrics(),rating=metrics.reduce((a,x)=>a+x.rating,0)/Math.max(1,metrics.length);return`<div class="card" style="margin-bottom:12px"><b>Central business intelligence</b><div class="mut">All active branches · monthly figures · fictional sample data for the prototype. Live demo orders, bookings and payments add to their branch totals.</div></div><div class="g">${K('Combined monthly revenue',rs(tot.revenue),'💰')}${K('Combined orders',tot.orders.toLocaleString('en-IN'),'🧾')}${K('Combined bookings',tot.bookings.toLocaleString('en-IN'),'📅')}${K('Average branch rating',rating.toFixed(1)+' / 5','⭐')}${K('Open locations',BRANCHES.filter(b=>b.status=='Open').length,'🏬')}</div><div class="g g3" style="margin-top:14px">${C('Revenue by branch',BR(metrics.map(x=>[x.b.name,x.revenue])))}${C('Orders by branch',BR(metrics.map(x=>[x.b.name,x.orders])))}${C('Bookings by branch',BR(metrics.map(x=>[x.b.name,x.bookings])))}</div><div style="margin-top:14px">${C('Branch performance comparison',TB(['Branch','Revenue','Orders','Bookings','Avg. order','Rating','Capacity','Busy tables'],metrics.sort((a,b)=>b.revenue-a.revenue).map(x=>[`<b>${esc(x.b.name)}</b>`,rs(x.revenue),x.orders.toLocaleString('en-IN'),x.bookings.toLocaleString('en-IN'),rs(x.revenue/Math.max(1,x.orders)),`⭐ ${x.rating.toFixed(1)}`,x.b.capacity,`${(S.tablesByBranch[x.b.id]||[]).filter(t=>t.st=='Busy').length}/${(S.tablesByBranch[x.b.id]||[]).length}`])),'')}</div><div class="g g3" style="margin-top:14px">${C('Popular dishes · sample',BR([...S.menu].sort((a,b)=>b.sold-a.sold).slice(0,6).map(m=>[m.n,m.sold])))}${C('Peak hours · sample',BR([['12:00',8],['13:00',22],['14:00',14],['19:00',19],['20:00',26],['21:00',11]]))}${C('Sales by category · sample',BR(Object.entries(S.menu.reduce((a,m)=>(a[m.cat]=(a[m.cat]||0)+m.sold,a),{}))))}</div>`};
-PG.admin_set=()=>C('Settings ⚙️',[['gst','GST %'],['adv','Advance %'],['grace','Grace period (min)']].map(([k,l])=>`<div class="row sp" style="margin:8px 0"><span>${l}</span><input type="number" value="${S.set[k]}" style="width:90px" onchange="S.set['${k}']=+this.value;lg('${l} set to '+this.value)"></div>`).join('')+`<div class="row sp"><span>Current operational branch</span><b>${esc(branch(S.branchId).name)}</b></div><button class="b t" onclick="go('branches')">Manage locations</button>`);
-PG.admin_audit=()=>C('Audit log 🧾',S.logs.map(l=>`<div class="mut">${l}</div>`).join(''));
-let io;function reveal(){io&&io.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
-function rd(){const y=scrollY,v=S.view;$('#app').innerHTML=v=='land'?land():v=='login'?login():v=='load'?load():app();if(v=='land')reveal();if(v=='app'){S.anim=0}if(v!='land'&&v!='app')scrollTo(0,0);else scrollTo(0,y)}
-setInterval(()=>{if(S.view=='app'&&S.role=='chef'&&S.nav=='board')rd()},30000);rd();
-</script></body></html>
+        /* ---------- login ---------- */
+        const sv = () => ['lid', 'lpw', 'lname'].forEach(k => { const e = $('#' + k); if (e) S.lg[k] = e.value });
+        function login() {
+            const L = S.lg; return `<div class="auth"><span class="ad fl" style="top:6%;left:6%">🍕</span><span class="ad fl" style="bottom:8%;right:8%">🍜</span><span class="ad fl" style="top:12%;right:12%">🧁</span><div class="card authc ${L.err ? 'shake' : ''}"><div class="logo" style="text-align:center;cursor:pointer" onclick="S.view='land';rd()">🍖 Shaurya<b>wada</b></div><div class="row" style="margin:12px 0"><button class="b ${L.tab == 'in' ? 't' : 'w'} s" onclick="sv();S.lg.tab='in';rd()">Log in</button><button class="b ${L.tab == 'up' ? 't' : 'w'} s" onclick="sv();S.lg.tab='up';rd()">Sign up</button></div>
+<div class="mut">I am a</div><div class="row" style="margin:6px 0 12px">${Object.entries(ROLES).map(([k, [n, e]]) => `<span class="chip ${L.role == k ? 'on' : ''}" role="button" tabindex="0" onclick="sv();S.lg.role='${k}';rd()">${e} ${n}</span>`).join('')}</div>
+${L.step ? `<p>We sent a 4-digit code to ${esc(L.lid)}. Type any 4 digits.</p><input id="otp" inputmode="numeric" maxlength="4" placeholder="1234" style="width:100%;font-size:24px;letter-spacing:10px;text-align:center"><button class="b t big" style="width:100%;margin-top:12px" onclick="enter()">Verify and enter</button>` : `${L.tab == 'up' ? `<input id="lname" placeholder="Your name" value="${esc(L.lname || '')}" style="width:100%;margin-bottom:10px">` : ''}<input id="lid" placeholder="Phone number or email" value="${esc(L.lid || '')}" style="width:100%;margin-bottom:10px"><input id="lpw" type="password" placeholder="Password" value="${esc(L.lpw || '')}" style="width:100%"><div class="mut" style="margin:6px 0">${L.err ? 'Add a phone or email and a password to continue.' : 'Demo mode: anything works.'}</div><button class="b t big" style="width:100%" onclick="doLogin()">${L.tab == 'up' ? 'Create account' : 'Log in'}</button>`}</div></div>`
+        }
+        function doLogin() { sv(); const L = S.lg; if (!L.lid || !L.lpw) { L.err = 1; rd(); L.err = 0; return } if (/^[\d\s+]{7,}$/.test(L.lid) && !L.step) { L.step = 1; rd(); return } enter() }
+        function enter() { const L = S.lg; S.name = (L.lname || (L.lid || 'Foodie').split('@')[0]).replace(/\d/g, '').trim() || 'Foodie'; S.name = S.name[0].toUpperCase() + S.name.slice(1); S.view = 'load'; rd(); setTimeout(() => { S.view = 'app'; S.role = L.role; S.nav = NAV[S.role][0][0]; S.anim = 1; L.step = 0; lg(S.name + ' signed in as ' + S.role); rd(); toast('Welcome, ' + S.name + '! 🎉'); boom() }, 1300) }
+        const load = () => `<div class="load"><div><div class="pot">🍲</div>Cooking up your dashboard...</div></div>`;
+        /* ---------- shell ---------- */
+        function app() {
+            const R = ROLES[S.role], n = S.nt.filter(x => x.to == S.role).length, cc = cart().reduce((a, i) => a + i.q, 0), P = PG[S.role + '_' + S.nav];
+            return `<div class="shell"><aside><div class="logo" style="margin-bottom:12px">🍖 Shaurya<b>wada</b></div>${NAV[S.role].map(([k, e, l]) => `<button class="b ${S.nav == k ? 'on' : ''}" onclick="go('${k}')">${e} ${l}</button>`).join('')}</aside><div class="main"><div class="top"><div><h2 style="margin:0">${R[1]} Hi ${esc(S.name)}!</h2><span class="mut">${R[0]} dashboard · ${esc(branch(S.branchId).name)}</span></div><div class="row">${S.role != 'cust' ? `<select aria-label="Select operational branch" onchange="switchBranch(this.value)">${BRANCHES.map(b => `<option value="${b.id}" ${S.branchId == b.id ? 'selected' : ''}>${esc(b.name)}</option>`).join('')}</select>` : ''}<select aria-label="Switch demo role" onchange="S.role=this.value;S.nav=NAV[S.role][0][0];S.anim=1;rd()">${Object.entries(ROLES).map(([k, v]) => `<option value="${k}" ${S.role == k ? 'selected' : ''}>${v[1]} ${v[0]}</option>`).join('')}</select><button class="b w" onclick="bell()">🔔 ${n}</button><button class="b w" onclick="S.view='land';rd()">Log out</button></div></div><div class="${S.anim ? 'enter' : ''}">${P()}</div></div>
+${S.role == 'cust' ? `<button class="b t fab ${S.bump ? 'bump' : ''}" onclick="S.cartOpen=1;rd()">🛒 ${cc}</button>` : ''}${S.cartOpen ? drawer() : ''}</div>`
+        }
+        function bell() { const l = S.nt.filter(x => x.to == S.role); toast(l.length ? l[0].m : 'No new notifications'); S.nt = S.nt.filter(x => x.to != S.role); rd() }
+        function drawer() {
+            const c = cart(), f = branchTables().filter(t => t.st == 'Free'), s = c.reduce((a, i) => a + mi(i.id).p * i.q, 0); return `<div class="drawer"><div class="row sp"><h2 style="margin:0">Your basket 🧺</h2><button class="b s" onclick="S.cartOpen=0;rd()">Close</button></div><div class="mut">Branch: ${esc(branch(S.branchId).name)}</div>${c.map(i => `<div class="card" style="margin:10px 0"><div class="row sp"><b>${mi(i.id).e} ${mi(i.id).n}</b><span>${rs(mi(i.id).p * i.q)}</span></div><div class="row sp"><select onchange="S.cart['${i.id}'].sp=this.value">${['', 'Less spicy', 'Extra spicy', 'No onion', 'No garlic'].map(o => `<option ${i.sp == o ? 'selected' : ''} value="${o}">${o || 'Regular'}</option>`).join('')}</select><span class="row"><button class="b s" onclick="cq('${i.id}',-1)">-</button><b>${i.q}</b><button class="b s" onclick="cq('${i.id}',1)">+</button></span></div></div>`).join('') || '<p>Your basket is hungry. Add something yummy!</p>'}
+<div class="row" style="margin:8px 0"><span class="chip ${S.ot == 'dine' ? 'on' : ''}" role="button" tabindex="0" onclick="S.ot='dine';rd()">🪑 Dine-in</span><span class="chip ${S.ot == 'pre' ? 'on' : ''}" role="button" tabindex="0" onclick="S.ot='pre';rd()">⏰ Pre-order</span></div>
+${S.ot == 'dine' ? (S.myTb ? `<p>Ordering to table <b>${S.myTb}</b></p>` : `<select id="ctb"><option value="">Scan table QR (pick a table)</option>${f.map(t => `<option>${t.id}</option>`).join('')}</select>`) : (S.myRes ? `<p>Pre-order for booking ${S.myRes.id} at ${S.myRes.slot}. The kitchen starts when you are close.</p>` : '<p class="mut">Pre-order needs a reservation. Book one first.</p>')}
+<textarea id="cnote" placeholder="Notes for the chef (allergies, extra hot...)" style="width:100%;margin:8px 0"></textarea><label><input type="checkbox" id="crush"> Rush my order 🏃</label><div class="row sp" style="margin:10px 0"><b>Subtotal</b><b>${rs(s)}</b></div><button class="b t big" style="width:100%" ${c.length ? '' : 'disabled'} onclick="place()">Place order</button></div>`
+        }
+        const cq = (id, d) => { const c = S.cart[id] || { q: 0 }; c.q = Math.max(0, c.q + d); S.cart[id] = c; S.bump = 1; S.anim = 0; rd(); S.bump = 0 };
+        function place() {
+            if (branch(S.branchId).status != 'Open') return toast('This branch is temporarily closed'); const c = cart(); let tb = S.myTb, res = null; if (S.ot == 'dine') { if (!tb) { tb = val('ctb'); if (!tb) return toast('Pick a table first'); S.myTb = tb; tbl(tb).st = 'Busy' } } else { if (!S.myRes) { S.cartOpen = 0; toast('Reserve a table first'); return go('reserve') } res = S.myRes.id }
+            const o = { id: S.on++, branchId: S.branchId, tb: res ? null : tb, res, who: 'me', items: c, st: res ? 'Scheduled' : 'New', t: Date.now(), rush: $('#crush').checked, note: esc(val('cnote')) }; S.orders.push(o); S.cart = {}; nt('chef', 'New order #' + o.id + ' · ' + branch(o.branchId).name + (o.rush ? ' (RUSH)' : '')); lg('Order #' + o.id + ' placed at ' + branch(o.branchId).name); boom(); toast('Order sent to ' + branch(o.branchId).name + ' kitchen!'); go('orders')
+        }
+        /* ---------- customer ---------- */
+        const PG = {};
+        PG.cust_branches = () => { const q = (S.branchQ || '').trim().toLowerCase(), list = BRANCHES.filter(b => !q || (b.name + ' ' + b.city + ' ' + b.address).toLowerCase().includes(q)); return `<div class="card" style="margin-bottom:14px"><h2>Find your Shauryawada 📍</h2><p class="mut">Choose a location to see its menu, bookings and service. These 10 Pune locations and their contact, hours, capacity and performance details are sample prototype data.</p><input aria-label="Search city or area" placeholder="Search Pune location…" value="${esc(S.branchQ || '')}" oninput="S.branchQ=this.value;S.anim=0;rd();const e=$('#branch-search');if(e){e.focus();e.setSelectionRange(e.value.length,e.value.length)}" id="branch-search" style="width:min(100%,520px)"></div><div class="g g3">${list.map(b => `<article class="card branch-card ${S.branchId == b.id ? 'selected' : ''}"><div class="row sp"><h3 style="margin:0">${esc(b.name)}</h3>${S.branchId == b.id ? '<span class="tag g1">Selected</span>' : ''}</div><b>${esc(b.city)}</b><div class="mut">${esc(b.address)}<br>☎ ${esc(b.phone)}<br>🕒 ${esc(b.hours)}<br>🍲 ${esc(b.cuisine)}<br>🪑 ${b.capacity} seats · Parking: ${esc(b.parking)}</div><div class="tag g1">${esc(b.status)}</div><button class="b t" onclick="selectBranch('${b.id}')">${S.branchId == b.id ? 'Continue with this branch' : 'Select branch'}</button></article>`).join('') || '<p>No branches match that search.</p>'}</div><p class="mut" style="margin-top:14px">Sample branch data is for demonstration. Replace it with management-approved addresses, phone numbers, hours, capacity, menus and availability before launch.</p>` };
+        function activeBookingFor(id) { return S.res.slice().reverse().find(r => r.me && r.who == S.name && (r.branchId || 'handewadi') == id && r.st == 'Booked') || null }
+        function switchBranch(id) { if (!BRANCHES.some(b => b.id == id)) return; if (S.branchId == id) return; if (cart().length && !confirm('Switching branches will clear your basket. Continue?')) { rd(); return } if (cart().length) S.cart = {}; S.branchId = id; S.myRes = activeBookingFor(id); S.myTb = null; S.tk = ''; S.sc = {}; toast('Now viewing ' + branch(id).name); rd() }
+        function selectBranch(id) { const b = BRANCHES.find(x => x.id == id); if (!b) return; if (S.branchId == id) { go('home'); return } if (!switchCustomerBranch(id)) return; toast('Branch selected: ' + b.name); go('home') }
+        function switchCustomerBranch(id) { if (!BRANCHES.some(b => b.id == id)) return 0; if (S.branchId == id) return 1; if (cart().length && !confirm('Switching branches will clear your basket. Continue?')) return 0; if (cart().length) S.cart = {}; S.branchId = id; S.myRes = activeBookingFor(id); S.myTb = null; return 1 }
+        PG.cust_home = () => {
+            const sp = S.spec ? mi(S.spec.id) : mi('m1'); return `<div class="g g3">${C('Today’s special ' + sp.e, `<div class="tile">${sp.e}</div><b>${sp.n}</b> ${S.spec ? `<span class="tag r">${S.spec.off}% off</span>` : ''}<div class="mut">${S.spec ? esc(S.spec.note) : sp.d}</div><button class="b t" style="margin-top:8px" onclick="cq('${sp.id}',1)">Add to basket</button>`)}${C('Treat points 🎁', `<b style="font:700 34px Fredoka">${S.pts}</b> pts<div class="bw" style="grid-template-columns:1fr"><div class="bar" style="width:${Math.min(100, S.pts / 5)}%;background:var(--mint)"></div></div><div class="mut">${S.pts >= 500 ? 'Gold diner!' : S.pts >= 250 ? 'Silver diner. ' + (500 - S.pts) + ' pts to Gold' : 'Bronze diner. ' + (250 - S.pts) + ' pts to Silver'}</div><button class="b m s" onclick="go('rewards')">Spin and redeem</button>`)}${C('Quick bites', `<div class="row">${[['menu', '🍽️ Order'], ['reserve', '📅 Reserve'], ['table', '🪑 My table'], ['orders', '🛵 Track']].map(([k, l]) => `<button class="b" onclick="go('${k}')">${l}</button>`).join('')}</div>${S.myRes ? `<p>Booking <b>${S.myRes.id}</b> at ${S.myRes.slot} for ${S.myRes.g}</p>` : '<p class="mut">No booking yet</p>'}`)}</div>
+<h2 style="margin-top:20px">Offers for you</h2><div class="g">${S.cp.filter(c => c.on).map(c => `<div class="card" style="background:var(--mus);color:var(--dk)"><b style="font:700 22px Fredoka">${c.c}</b><div>${c.d}</div></div>`).join('')}</div><h2 style="margin-top:20px">Trending now 🔥</h2><div class="g">${[...S.menu].sort((a, b) => b.sold - a.sold).slice(0, 4).map(mcard).join('')}</div>`
+        };
+        function mcard(m) { const q = (S.cart[m.id] || {}).q || 0, f = S.fav.includes(m.id); return `<div class="card" style="${m.av ? '' : 'opacity:.55'}"><div class="tile ${m.v ? 'v' : ''}">${m.e}</div><div class="row sp"><h3 style="margin:0"><span class="veg ${m.v ? '' : 'n'}"></span>${m.n}</h3><button class="b s w" aria-label="Favourite" onclick="fv('${m.id}')">${f ? '💖' : '🤍'}</button></div><div class="mut">${m.d}</div><div class="row sp" style="margin:6px 0"><b>${rs(m.p)}</b><span class="tag y">⭐ ${m.rt}</span><span class="mut">${m.pr} min</span></div>${m.av ? `<div class="row sp"><button class="b t s" onclick="cq('${m.id}',1)">Add +</button>${q ? `<span class="row"><button class="b s" onclick="cq('${m.id}',-1)">-</button><b>${q}</b></span>` : ''}</div>` : '<span class="tag r">Sold out today</span>'}</div>` }
+        const fv = id => { S.fav = S.fav.includes(id) ? S.fav.filter(x => x != id) : [...S.fav, id]; S.anim = 0; rd() };
+        PG.cust_menu = () => { let L = S.menu.filter(m => (S.cat == 'All' || m.cat == S.cat) && (!S.vo || m.v) && (!S.q || m.n.toLowerCase().includes(S.q.toLowerCase()))); L.sort((a, b) => S.sort == 'pop' ? b.sold - a.sold : S.sort == 'lo' ? a.p - b.p : S.sort == 'hi' ? b.p - a.p : a.pr - b.pr); return `<div class="row" style="margin-bottom:12px"><input id="mq" placeholder="Search dishes" value="${esc(S.q)}" oninput="S.q=this.value;S.anim=0;rd();$('#mq').focus();$('#mq').setSelectionRange(99,99)"><select onchange="S.sort=this.value;S.anim=0;rd()">${[['pop', 'Most loved'], ['lo', 'Price low'], ['hi', 'Price high'], ['fast', 'Quickest']].map(([k, l]) => `<option value="${k}" ${S.sort == k ? 'selected' : ''}>${l}</option>`).join('')}</select><span class="chip ${S.vo ? 'on' : ''}" role="button" tabindex="0" onclick="S.vo=!S.vo;S.anim=0;rd()">🌱 Veg only</span></div><div class="row" style="margin-bottom:14px">${['All', ...new Set(S.menu.map(m => m.cat))].map(c => `<span class="chip ${S.cat == c ? 'on' : ''}" role="button" tabindex="0" onclick="S.cat='${c}';S.anim=0;rd()">${c}</span>`).join('')}</div><div class="g">${L.map(mcard).join('') || '<p>No dishes match. Try another search!</p>'}</div>` };
+        const SL = (() => { let a = []; for (let m = 720; m <= 1290; m += 30)a.push(pad(Math.floor(m / 60)) + ':' + pad(m % 60)); return a })();
+        const seed = { '13:00': 7, '13:30': 5, '20:00': 8, '20:30': 4, '19:30': 6 }; const left = s => Math.max(0, 10 - (seed[s] || 0) - S.res.filter(r => (r.branchId || 'handewadi') == S.branchId && r.slot == s && r.st == 'Booked').length);
+        PG.cust_reserve = () => {
+            const r = S.myRes, g = S.lastRes || { g: 2, slot: null, seat: 'Indoor', occ: '' }; return `<div class="card" style="margin-bottom:12px"><b>Reserve at ${esc(branch(S.branchId).name)}</b> · ${esc(branch(S.branchId).address)} · ${esc(branch(S.branchId).hours)}</div><div class="g g3">${C('Pick your slot 📅', `<div class="row" style="margin-bottom:8px">Guests <button class="b s" onclick="rg(-1)">-</button><b>${g.g}</b><button class="b s" onclick="rg(1)">+</button><select onchange="S.lastRes.seat=this.value">${['Indoor', 'Outdoor', 'Family', 'Group'].map(o => `<option ${g.seat == o ? 'selected' : ''}>${o}</option>`).join('')}</select><select onchange="S.lastRes.occ=this.value"><option value="">Occasion?</option>${['Birthday 🎂', 'Anniversary 💕', 'Family lunch', 'Business'].map(o => `<option ${g.occ == o ? 'selected' : ''}>${o}</option>`).join('')}</select></div><div class="row">${SL.map(s => `<button class="b s ${g.slot == s ? 't' : 'w'}" ${left(s) ? '' : 'disabled'} onclick="S.lastRes.slot='${s}';S.anim=0;rd()">${s}<br><small>${left(s) ? left(s) + ' left' : 'Full'}</small></button>`).join('')}</div><p class="mut">Full slot? <button class="b s" onclick="S.wl.push({n:S.name,g:${g.g},branchId:S.branchId});toast('You are on the waitlist!')">Join waitlist</button></p>`)}
+${C('Confirm 💳', `<div>Advance (${S.set.adv}% of ₹${g.g * 350} estimate): <b>${rs(g.g * 350 * S.set.adv / 100)}</b></div><p class="mut">Free cancellation before your day. Late cancel keeps 50%. Grace period ${S.set.grace} min.</p>${branch(S.branchId).status != 'Open' ? '<div class="tag r">This branch is temporarily closed.</div>' : ''}<button class="b t big" ${g.slot && !S.busy && branch(S.branchId).status == 'Open' ? '' : 'disabled'} onclick="book()">${S.busy ? 'Verifying payment...' : 'Pay and book'}</button>`)}
+${r && r.st == 'Booked' ? C('Your booking 🎟️', `<div class="q">${qr(r.tok)}</div><b>${r.id}</b> · ${esc(branch(r.branchId || 'handewadi').name)} · ${r.slot}, ${r.g} guests, ${r.seat}${r.occ ? ', ' + r.occ : ''}<div class="mut">Show this demo QR at reception.</div><div class="row" style="margin-top:8px"><button class="b m s" onclick="S.ot='pre';go('menu')">Pre-order food</button><button class="b s w" onclick="S.myRes.st='Cancelled';S.myRes=null;rd()">Cancel</button></div>`) : ''}</div>`
+        };
+        const rg = d => { S.lastRes = S.lastRes || { g: 2, slot: null, seat: 'Indoor', occ: '' }; S.lastRes.g = Math.max(1, Math.min(10, S.lastRes.g + d)); S.anim = 0; rd() };
+        function book() { if (branch(S.branchId).status != 'Open') return toast('This branch is temporarily closed'); const g = S.lastRes; S.busy = 1; rd(); setTimeout(() => { S.busy = 0; const r = { id: 'R' + S.rn++, branchId: S.branchId, who: S.name, slot: g.slot, g: g.g, seat: g.seat, occ: g.occ, st: 'Booked', tok: uid(), me: 1 }; S.res.push(r); S.myRes = r; S.pays.push({ id: 'pay_' + uid().slice(0, 6), amt: g.g * 350 * S.set.adv / 100, bid: r.id, branchId: S.branchId }); nt('staff', 'New booking ' + r.id + ' · ' + branch(S.branchId).name + ' at ' + r.slot); lg('Booking ' + r.id + ' confirmed at ' + branch(S.branchId).name); boom(); S.anim = 1; rd(); toast('Table booked at ' + branch(S.branchId).name + '! 🎉') }, 1000) }
+        const STG = [['🧾', 'Received'], ['👍', 'Accepted'], ['🍳', 'Cooking'], ['🛎️', 'Ready'], ['😋', 'Served']], SI = { Scheduled: -1, New: 0, Accepted: 1, Preparing: 2, Ready: 3, Served: 4 };
+        PG.cust_orders = () => { const o = mine().slice().reverse(); return o.map(x => `<div class="card" style="margin-bottom:14px"><div class="row sp"><b>Order #${x.id} ${x.rush ? '🏃' : ''}</b><span class="tag ${x.st == 'Served' ? 'g1' : 'y'}">${x.st == 'Scheduled' ? 'Held until you arrive' : x.st}</span></div><div class="mut">${esc(branch(x.branchId || 'handewadi').name)} · ${x.items.map(i => i.q + ' x ' + mi(i.id).e + ' ' + mi(i.id).n).join(', ')} | ${rs(osub(x))}</div><div class="track">${STG.map(([e, l], i) => `<div class="stp ${i < SI[x.st] ? 'd' : i == SI[x.st] ? 'c' : ''}"><i>${e}</i>${l}</div>`).join('')}</div>${x.st != 'Served' && x.st != 'Scheduled' ? `<div class="mut">Estimated ready in about ${Math.max(2, Math.max(...x.items.map(i => mi(i.id).pr)) - Math.floor((Date.now() - x.t) / 6e4))} min</div>` : ''}<button class="b s w" onclick="again(${x.id})">Order again</button></div>`).join('') || C('No orders yet', `<p>Your tracker will light up here.</p><button class="b t" onclick="go('menu')">Browse the menu</button>`) + `<h2>Notifications</h2>` + S.nt.filter(n => n.to == 'cust').map(n => `<div class="mut">${n.m}</div>`).join('') };
+        function bill() { const os = S.myTb ? unpaid(S.myTb) : [], s = os.reduce((a, o) => a + osub(o), 0), c = S.cpn, d = c ? (c.t == 'p' ? s * c.v / 100 : c.v) : 0, rd_ = S.redeem ? Math.min(S.pts / 10, s * .2) : 0, g = (s - d - rd_) * S.set.gst / 100, t = s - d - rd_ + g + S.tip; return { os, s, d, rd: rd_, g, t } }
+        PG.cust_table = () => {
+            if (!S.myTb) return C('Scan your table QR 📷', `<p>At the restaurant? Pick your table to start a session.</p><select id="ctb2"><option value="">Choose table</option>${branchTables().filter(t => t.st == 'Free').map(t => `<option>${t.id}</option>`).join('')}</select> <button class="b t" onclick="const v=val('ctb2');if(v){S.myTb=v;tbl(v).st='Busy';lg('Table '+v+' QR session');rd()}">Open session</button>`) + (S.rc ? C('Receipt 🎉', `<div>Paid ${rs(S.rc.t)} at ${S.rc.at}</div><div class="mut">Ref ${S.rc.ref}. You earned ${S.rc.pts} points and a free spin!</div>`) : '');
+            const b = bill(); return `<div class="g g3">${C('Table ' + S.myTb + ' service 🛎️', `<div class="row">${[['💧', 'Water'], ['🙋', 'Call waiter'], ['🧑‍💼', 'Manager'], ['🧾', 'Bill please']].map(([e, l]) => `<button class="b" onclick="S.reqs.push({id:Date.now(),branchId:S.branchId,tb:S.myTb,r:'${l}',done:0});nt('staff','${S.myTb}: ${l}');toast('${l} requested')">${e} ${l}</button>`).join('')}</div><button class="b m" style="margin-top:10px" onclick="go('menu')">Order more</button>`)}
+${C('Your bill 🧾', b.os.flatMap(o => o.items).map(i => `<div class="row sp"><span>${i.q} x ${mi(i.id).n}</span><span>${rs(mi(i.id).p * i.q)}</span></div>`).join('') + `<hr><div class="row sp"><span>Subtotal</span><span>${rs(b.s)}</span></div>${b.d ? `<div class="row sp"><span>Coupon ${S.cpn.c}</span><span>-${rs(b.d)}</span></div>` : ''}${b.rd ? `<div class="row sp"><span>Points</span><span>-${rs(b.rd)}</span></div>` : ''}<div class="row sp"><span>GST ${S.set.gst}%</span><span>${rs(b.g)}</span></div>${S.tip ? `<div class="row sp"><span>Tip</span><span>${rs(S.tip)}</span></div>` : ''}<div class="row sp"><b>Total</b><b>${rs(b.t)}</b></div><div class="row sp"><span>Split ${S.split} ways</span><b>${rs(b.t / S.split)} each</b></div>`)}
+${C('Make it sweeter 🍭', `<div class="row"><input id="cc" placeholder="Coupon code" style="width:130px"><button class="b s" onclick="const c=S.cp.find(x=>x.on&&x.c==val('cc').toUpperCase());if(c&&bill().s>=c.min){S.cpn=c;toast('Coupon applied!')}else toast('Code not valid for this bill');rd()">Apply</button></div><label class="row"><input type="checkbox" ${S.redeem ? 'checked' : ''} onchange="S.redeem=this.checked;rd()"> Use my ${S.pts} points</label><div class="row">Tip ${[0, 20, 50, 100].map(v => `<span class="chip ${S.tip == v ? 'on' : ''}" role="button" tabindex="0" onclick="S.tip=${v};rd()">${v ? rs(v) : 'None'}</span>`).join('')}</div><div class="row">Split <button class="b s" onclick="S.split=Math.max(1,S.split-1);rd()">-</button><b>${S.split}</b><button class="b s" onclick="S.split++;rd()">+</button></div><button class="b t big" style="width:100%;margin-top:8px" ${b.t && !S.busy ? '' : 'disabled'} onclick="pay()">${S.busy ? 'Verifying UPI...' : 'Pay ' + rs(b.t) + ' via UPI'}</button>`)}${S.rc ? C('Receipt 🎉', `<div>Paid ${rs(S.rc.t)} on ${S.rc.at}</div><div class="mut">Ref ${S.rc.ref}. You earned ${S.rc.pts} points and a free spin!</div>`) : ''}</div>`
+        };
+        function pay() { const b = bill(); S.busy = 1; rd(); setTimeout(() => { S.busy = 0; b.os.forEach(o => o.paid = 1); const p = Math.floor(b.t / 10); S.pts += p; S.spins++; S.pays.push({ id: 'pay_' + uid().slice(0, 6), amt: b.t, bid: S.myTb, branchId: S.branchId }); S.rc = { t: b.t, at: now(), ref: uid().slice(0, 8), pts: p }; tbl(S.myTb).st = 'Bill'; nt('staff', 'Table ' + S.myTb + ' at ' + branch(S.branchId).name + ' paid ' + rs(b.t)); lg('Table ' + S.myTb + ' paid ' + rs(b.t)); if (S.redeem) S.pts -= Math.round(b.rd * 10); S.cpn = null; S.redeem = 0; S.tip = 0; S.myTb = null; boom(); rd(); toast('Payment verified. Thank you!') }, 1100) }
+        const PRZ = ['+10 points', '₹50 off next bill', 'Free Solkadhi', '5% off', '+100 points', 'Sweet hug (no prize)'];
+        PG.cust_rewards = () => `<div class="g g3">${C('Spin and win 🎡', `<div class="wp">🔻</div><div class="wheel" id="wh" style="transform:rotate(${S.rot}deg)"></div><div class="row" style="justify-content:center"><button class="b t big" ${S.spins > 0 && !S.busy ? '' : 'disabled'} onclick="spin()">Spin (${S.spins} left)</button></div><div class="mut" style="text-align:center">Pay a bill to earn more spins.</div>`)}${C('Wallet 👛', `<b style="font:700 32px Fredoka">${S.pts} pts</b><div class="mut">Every ₹10 spent gives 1 point. 10 points = ₹1.</div><hr>${S.cp.filter(c => c.on).map(c => `<div class="row sp"><b>${c.c}</b><span class="mut">${c.d}</span></div>`).join('')}`)}${C('Invite friends 💌', `<div>Your code: <b>${S.name.toUpperCase().slice(0, 5)}50</b></div><div class="mut">Friends get ₹50 off, you get 100 points.</div><button class="b m" onclick="navigator.clipboard&&navigator.clipboard.writeText('${S.name.toUpperCase().slice(0, 5)}50');toast('Copied!')">Copy code</button>`)}</div>`;
+        function spin() { S.spins--; S.busy = 1; const i = Math.floor(Math.random() * 6); S.rot += 1800 + (360 - i * 60 - 30); $('#wh').style.transform = 'rotate(' + S.rot + 'deg)'; setTimeout(() => { S.busy = 0; if (i == 0) S.pts += 10; if (i == 4) S.pts += 100; if (i == 1) S.cp.push({ c: 'SPIN50', d: '₹50 off bills above ₹300', t: 'f', v: 50, min: 300, on: 1 }); boom(); rd(); toast('You won: ' + PRZ[i]) }, 3100) }
+        PG.cust_favs = () => `<div class="g">${S.fav.map(mi).filter(Boolean).map(mcard).join('') || '<p>Tap the 🤍 on any dish to save it here.</p>'}</div>`;
+        PG.cust_reviews = () => `<div class="g g3">${C('Rate your visit ⭐', `<div class="row">${[1, 2, 3, 4, 5].map(n => `<button class="b s ${S.stars >= n ? 't' : 'w'}" onclick="S.stars=${n};S.anim=0;rd()">${n}⭐</button>`).join('')}</div><div class="row" style="margin:8px 0">${['Food', 'Service', 'Cleanliness', 'Ambience'].map(t => `<span class="chip ${S.tags.includes(t) ? 'on' : ''}" role="button" tabindex="0" onclick="S.tags=S.tags.includes('${t}')?S.tags.filter(x=>x!='${t}'):[...S.tags,'${t}'];S.anim=0;rd()">${t}</span>`).join('')}</div><textarea id="rvt" placeholder="Tell us what you loved" style="width:100%"></textarea><button class="b t" style="margin-top:8px" onclick="S.rv.unshift({n:S.name,s:S.stars,m:esc(val('rvt'))+(S.tags.length?' ['+S.tags.join(', ')+']':''),r:'',hide:0});S.pts+=20;toast('Thanks! +20 points');rd()">Post review</button>`)}${C('What diners say', S.rv.filter(r => !r.hide).map(r => `<div style="margin-bottom:8px"><b>${esc(r.n)}</b> ${'⭐'.repeat(r.s)}<div>${r.m}</div>${r.r ? `<div class="mut">Reply: ${esc(r.r)}</div>` : ''}</div>`).join(''))}</div>`;
+        PG.cust_profile = () => `<div class="g g3">${C('About me 🙂', `<div class="row" style="margin-bottom:8px">Phone <input value="${S.prof.phone}" onchange="S.prof.phone=this.value"></div><div class="row" style="margin-bottom:8px">Diet <select onchange="S.prof.diet=this.value">${['Non-veg', 'Veg', 'Jain', 'Eggetarian'].map(o => `<option ${S.prof.diet == o ? 'selected' : ''}>${o}</option>`).join('')}</select></div><div class="row">Allergies <input value="${S.prof.allergy}" onchange="S.prof.allergy=this.value"></div>`)}${C('History 📜', `<div>${mine().length} orders, ${S.res.filter(r => r.me).length} bookings, ${S.pts} points</div>${S.pays.slice(-4).map(p => `<div class="mut">${p.id} ${rs(p.amt)}</div>`).join('')}`)}${C('Notifications 🔔', ['Order updates', 'Offers and deals', 'Booking reminders'].map(n => `<label class="row"><input type="checkbox" checked> ${n}</label>`).join(''))}</div>`;
+        /* ---------- chef ---------- */
+        const NX = { Scheduled: ['New', 'Release now'], New: ['Accepted', 'Accept'], Accepted: ['Preparing', 'Start cooking'], Preparing: ['Ready', 'Mark ready'] };
+        const adv = id => { const o = S.orders.find(x => x.id == id); o.st = NX[o.st][0]; if (o.st == 'New') o.t = Date.now(); if (o.who == 'me') nt('cust', 'Order #' + id + ' is ' + o.st); if (o.st == 'Ready') nt('staff', 'Order #' + id + ' ready for ' + (o.tb || 'arrival')); lg('Order #' + id + ' ' + o.st); S.anim = 0; rd() };
+        PG.chef_board = () => `<div class="card" style="margin-bottom:12px"><b>Kitchen branch:</b> ${esc(branch(S.branchId).name)} · Orders are filtered to this branch.</div><div class="g" style="grid-template-columns:repeat(auto-fit,minmax(230px,1fr))">${['Scheduled', 'New', 'Accepted', 'Preparing', 'Ready'].map(c => `<div><h3>${c == 'Scheduled' ? 'Pre-orders held ⏰' : c}</h3>${S.orders.filter(o => (o.branchId || 'handewadi') == S.branchId && o.st == c).map(o => { const el = Math.floor((Date.now() - o.t) / 6e4), mp = Math.max(...o.items.map(i => mi(i.id).pr)), late = c != 'Scheduled' && c != 'Ready' && el > mp, r = S.res.find(x => x.id == o.res); return `<div class="card ki ${late ? 'late' : ''} ${o.rush ? 'rush' : ''}"><b>#${o.id}</b> ${o.tb ? 'Table ' + o.tb : 'Arriving ' + (r ? r.slot : '')} ${o.rush ? '<span class="tag r">Rush</span>' : ''}${late ? '<span class="tag r">Late</span>' : ''}${o.items.map(i => `<div>${i.q} x ${mi(i.id).e} ${mi(i.id).n} ${i.sp ? '<i>(' + i.sp + ')</i>' : ''}</div>`).join('')}${o.note ? `<div class="tag y">📝 ${o.note}</div>` : ''}<div class="mut">${c == 'Scheduled' ? 'Start at ' + (r ? fmm(+r.slot.slice(0, 2) * 60 + +r.slot.slice(3) - mp) : '-') : el + ' min, longest dish ' + mp + ' min'}</div>${NX[c] ? `<button class="b t" style="width:100%;margin-top:6px" onclick="adv(${o.id})">${NX[c][1]}</button><div class="row" style="margin-top:6px"><select onchange="lg('Order #${o.id} to '+this.value)">${['Tandoor', 'Gravy', 'Grill', 'Cold'].map(s => `<option>${s}</option>`).join('')}</select><button class="b s w" onclick="nt('cust','Order #${o.id} is delayed about 10 min');toast('Customer told about the delay')">Delay</button></div>` : '<div class="tag g1">Waiting for waiter</div>'}</div>` }).join('') || '<div class="mut">All clear</div>'}</div>`).join('')}</div>`;
+        PG.chef_prep = () => { const a = {}; S.orders.filter(o => (o.branchId || 'handewadi') == S.branchId && ['Scheduled', 'New', 'Accepted', 'Preparing'].includes(o.st)).forEach(o => o.items.forEach(i => a[mi(i.id).e + ' ' + mi(i.id).n] = (a[mi(i.id).e + ' ' + mi(i.id).n] || 0) + i.q)); const m = S.ing.m || 'm1'; return `<div class="g g3">${C('Batch prep 🥘', BR(Object.entries(a)) || 'Nothing queued')}${C('Mise en place ✅', S.chk.map((c, i) => `<label class="row"><input type="checkbox" ${c[1] ? 'checked' : ''} onchange="S.chk[${i}][1]=this.checked?1:0"> ${c[0]}</label>`).join('') + `<div class="mut">${S.chk.filter(c => c[1]).length}/${S.chk.length} done</div>`)}${C('Recipe card 📖', `<select onchange="S.ing.m=this.value;S.anim=0;rd()">${S.menu.map(x => `<option value="${x.id}" ${m == x.id ? 'selected' : ''}>${x.n}</option>`).join('')}</select><p><b>${mi(m).n}</b>: ${mi(m).d}. Prep ${mi(m).pr} min.</p><ol><li>Marinate with house masala</li><li>Slow cook until tender</li><li>Rest, plate, garnish</li></ol>`)}</div>` };
+        PG.chef_stock = () => `<div class="g g3">${C('Dish availability 🍽️', S.menu.map(m => `<label class="row sp"><span>${m.e} ${m.n}</span><input type="checkbox" ${m.av ? 'checked' : ''} onchange="mi('${m.id}').av=this.checked?1:0;lg('${m.n} '+(this.checked?'on':'sold out'))"></label>`).join(''))}${C('Ingredients 📦', S.inv.map((x, i) => `<div class="row sp"><span>${x[0]} ${x[1] < x[3] ? '<span class="tag r">Low</span>' : ''}</span><b>${x[1]} ${x[2]}</b><button class="b s" onclick="nt('admin','Chef requests restock: ${x[0]}');toast('Restock requested')">Restock</button></div>`).join(''))}</div>`;
+        PG.chef_specials = () => `${C('Set today’s special ✨', `<div class="row"><select id="sp1">${S.menu.map(m => `<option value="${m.id}">${m.n}</option>`).join('')}</select><input id="sp2" type="number" placeholder="% off" style="width:90px"><input id="sp3" placeholder="Chef’s note"><button class="b t" onclick="S.spec={id:val('sp1'),off:+val('sp2')||0,note:esc(val('sp3'))};lg('Special set');toast('Customers can see it now!')">Publish</button></div>${S.spec ? `<p>Live: <b>${mi(S.spec.id).n}</b> ${S.spec.off}% off. ${S.spec.note}</p><button class="b s w" onclick="S.spec=null;rd()">Remove</button>` : ''}`)}`;
+        PG.chef_stats = () => { const branchOrders = S.orders.filter(o => (o.branchId || 'handewadi') == S.branchId), d = branchOrders.filter(o => o.st == 'Served').length; return `<div class="g">${K('Orders in kitchen', branchOrders.filter(o => ['New', 'Accepted', 'Preparing'].includes(o.st)).length, '🔥')}${K('Served', d, '🛎️')}${K('On-time rate', '92%', '⏱️')}${K('Avg prep', '24 min', '🍳')}</div><div style="margin-top:14px">${C('Top dishes', BR([...S.menu].sort((a, b) => b.sold - a.sold).slice(0, 6).map(m => [m.n, m.sold])))}</div>` };
+        /* ---------- staff ---------- */
+        PG.staff_floor = () => `<div class="tb">${branchTables().map(t => `<div class="tt ${t.st}"><span class="em">${{ Free: '🪑', Busy: '🍽️', Reserved: '📌', Cleaning: '🧽', Bill: '💳' }[t.st]}</span><b>${t.id}</b> <small>seats ${t.cap}</small><div>${t.st}</div><select onchange="tbl('${t.id}').st=this.value;S.anim=0;rd()">${['Free', 'Reserved', 'Busy', 'Bill', 'Cleaning'].map(s => `<option ${t.st == s ? 'selected' : ''}>${s}</option>`).join('')}</select></div>`).join('')}</div>`;
+        PG.staff_reqs = () => C('Guest requests · ' + esc(branch(S.branchId).name) + ' 🔔', S.reqs.filter(r => (r.branchId || 'handewadi') == S.branchId).map(r => `<div class="row sp"><span>${r.tb}: ${r.r}</span>${r.done ? '<span class="tag g1">Done</span>' : `<button class="b s m" onclick="S.reqs.find(x=>x.id==${r.id}).done=1;S.anim=0;rd()">Done</button>`}</div>`).join('') || 'No requests');
+        PG.staff_checkin = () => `<div class="g g3">${C('Scan token 📲', `<div class="mut">Verify a booking for ${esc(branch(S.branchId).name)}.</div><div class="row"><input id="tk" placeholder="Booking token"><button class="b t" onclick="const r=S.res.find(x=>x.tok==val('tk').trim());if(!r)toast('Invalid QR');else if((r.branchId||'handewadi')!=S.branchId)toast('This booking belongs to '+branch(r.branchId||'handewadi').name);else if(r.st=='Seated')toast('Duplicate QR: already seated');else seat(r.id)">Verify</button></div>`)}${C('Expected arrivals', S.res.filter(r => (r.branchId || 'handewadi') == S.branchId && r.st == 'Booked').map(r => `<div class="row sp"><span>${r.id} ${esc(r.who)}, ${r.slot}, ${r.g} guests</span><button class="b s m" onclick="seat('${r.id}')">Seat</button></div>`).join('') || 'None')}</div>`;
+        function seat(id) { const r = S.res.find(x => x.id == id); if (!r) return; if ((r.branchId || 'handewadi') != S.branchId) return toast('Switch to ' + branch(r.branchId || 'handewadi').name + ' to seat this booking'); const t = branchTables().find(t => ['Free', 'Reserved'].includes(t.st) && t.cap >= r.g); if (!t) return toast('No table fits. Use the waitlist'); r.st = 'Seated'; t.st = 'Busy'; S.orders.filter(o => o.res == id).forEach(o => o.tb = t.id); if (r.me) { S.myTb = t.id; nt('cust', 'Welcome! Your table is ' + t.id) } nt('chef', 'Booking ' + id + ' arrived at ' + t.id); lg(id + ' seated at ' + t.id); toast('Seated at ' + t.id); S.anim = 0; rd() }
+        PG.staff_walkin = () => `<div class="g g3">${C('Walk-in · ' + esc(branch(S.branchId).name) + ' 🚶', `<div class="row"><input id="wn" placeholder="Name"><input id="wg" type="number" value="2" min="1" style="width:70px"><button class="b t" onclick="walk()">Seat</button></div>`)}${C('Waitlist ⏳', S.wl.map((w, i) => ({ w, i })).filter(x => (x.w.branchId || 'handewadi') == S.branchId).map(({ w, i }) => `<div class="row sp"><span>${esc(w.n)} (${w.g})</span><span><button class="b s m" onclick="const t=branchTables().find(t=>t.st=='Free'&&t.cap>=S.wl[${i}].g);if(t){t.st='Busy';S.wl.splice(${i},1);toast('Seated at '+t.id);rd()}else toast('No table yet')">Seat</button> <button class="b s w" onclick="S.wl.splice(${i},1);rd()">X</button></span></div>`).join('') || 'Nobody waiting')}</div>`;
+        function walk() { const g = +val('wg') || 2, n = esc(val('wn') || 'Walk-in'), t = branchTables().find(t => t.st == 'Free' && t.cap >= g); if (t) { t.st = 'Busy'; toast(n + ' seated at ' + t.id) } else { S.wl.push({ n, g, branchId: S.branchId }); toast('Added to waitlist') } rd() }
+        PG.staff_take = () => { const tb = S.tk || ''; return C('Take an order ✍️', `<div class="mut">Branch: ${esc(branch(S.branchId).name)}</div><select onchange="S.tk=this.value;S.anim=0;rd()"><option value="">Table</option>${branchTables().filter(t => t.st == 'Busy').map(t => `<option ${tb == t.id ? 'selected' : ''}>${t.id}</option>`).join('')}</select><div class="row" style="margin:10px 0">${S.menu.filter(m => m.av).map(m => `<button class="b s w" onclick="S.sc=S.sc||{};S.sc['${m.id}']=(S.sc['${m.id}']||0)+1;S.anim=0;rd()">${m.e} ${m.n} ${(S.sc || {})[m.id] || ''}</button>`).join('')}</div><button class="b t" onclick="const it=Object.entries(S.sc||{}).map(([id,q])=>({id,q}));if(!S.tk||!it.length)return toast('Pick table and dishes');S.orders.push({id:S.on++,branchId:S.branchId,tb:S.tk,who:'Staff',items:it,st:'New',t:Date.now()});S.sc={};nt('chef','New order from staff at '+branch(S.branchId).name);toast('Sent to '+branch(S.branchId).name+' kitchen');rd()">Send to kitchen</button>`) };
+        PG.staff_serve = () => C('Ready to serve · ' + esc(branch(S.branchId).name) + ' 🍛', S.orders.filter(o => (o.branchId || 'handewadi') == S.branchId && o.st == 'Ready').map(o => `<div class="row sp"><span>#${o.id} to ${o.tb || 'arrival'}: ${o.items.map(i => i.q + ' x ' + mi(i.id).n).join(', ')}</span><button class="b s m" onclick="S.orders.find(x=>x.id==${o.id}).st='Served';if('${o.who}'=='me')nt('cust','Order #${o.id} served. Enjoy!');S.anim=0;rd()">Delivered</button></div>`).join('') || 'Nothing waiting');
+        PG.staff_billing = () => C('Billing 💳', branchTables().filter(t => unpaid(t.id).length).map(t => { const s = unpaid(t.id).reduce((a, o) => a + osub(o), 0), T_ = s * (1 + S.set.gst / 100); return `<div class="row sp"><span><b>${t.id}</b> ${rs(s)} + GST = <b>${rs(T_)}</b></span><span><button class="b s m" onclick="collect('${t.id}',${T_},'Cash')">Cash</button> <button class="b s" onclick="collect('${t.id}',${T_},'UPI')">UPI</button></span></div>` }).join('') || 'No open bills');
+        function collect(t, a, m) { unpaid(t).forEach(o => o.paid = 1); S.pays.push({ id: 'pay_' + uid().slice(0, 6), amt: a, bid: t, branchId: S.branchId }); tbl(t).st = 'Cleaning'; lg(t + ' at ' + branch(S.branchId).name + ' paid ' + rs(a) + ' by ' + m); toast('Collected ' + rs(a)); rd() }
+        PG.staff_tasks = () => `<div class="g g3">${C('Tables to clean 🧽', branchTables().filter(t => t.st == 'Cleaning' || t.st == 'Bill').map(t => `<div class="row sp"><span>${t.id}</span><button class="b s m" onclick="tbl('${t.id}').st='Free';rd()">Clean</button></div>`).join('') || 'All sparkling ✨')}${C('Daily checklist', S.tasks.map((c, i) => `<label class="row"><input type="checkbox" ${c[1] ? 'checked' : ''} onchange="S.tasks[${i}][1]=this.checked?1:0"> ${c[0]}</label>`).join(''))}</div>`;
+        PG.staff_shift = () => { const h = S.sh; return `<div class="g g3">${C('Time clock ⏱️', h.in ? `<p>On shift since ${h.since}</p><button class="b t" onclick="S.sh.in=0;toast('Clocked out');rd()">Clock out</button> <button class="b" onclick="S.sh.brk=!S.sh.brk;rd()">${h.brk ? 'End break' : 'Start break'}</button>` : `<button class="b m big" onclick="S.sh.in=1;S.sh.since=now();rd()">Clock in</button>`)}${C('Tips jar 💰', `<b style="font:700 30px Fredoka">${rs(h.tips.reduce((a, b) => a + b, 0))}</b><div class="row"><input id="tip" type="number" placeholder="Amount" style="width:100px"><button class="b s" onclick="S.sh.tips.push(+val('tip')||0);rd()">Add tip</button></div>`)}${C('My tasks today', `<div>${S.tasks.filter(t => t[1]).length}/${S.tasks.length} checklist done</div><div>${S.reqs.filter(r => r.done).length} requests handled</div>`)}</div>` };
+        PG.staff_notes = () => `${C('Shift handover 📒', `<div class="row"><input id="nn" placeholder="Leave a note" style="flex:1"><button class="b t" onclick="S.notes.unshift({t:now(),m:esc(val('nn'))});rd()">Post</button></div>${S.notes.map(n => `<div style="margin-top:8px"><span class="tag">${n.t}</span> ${n.m}</div>`).join('')}`)}`;
+        /* ---------- admin ---------- */
+        const rev = () => S.pays.reduce((a, p) => a + p.amt, 0);
+        const cleanText = x => String(x || '').trim().replace(/[<>]/g, ''), seedTables = () => [2, 2, 4, 4, 4, 6, 6, 8, 2, 4].map((cap, i) => ({ id: 'T' + (i + 1), cap, st: 'Free' }));
+        function addBranch() { const name = cleanText(val('bn')), city = cleanText(val('bc')), address = cleanText(val('ba')) || `${cleanText(val('bl')) || name}, ${city}, Maharashtra`; if (!name || !city) return toast('Enter a branch name and city'); if (BRANCHES.some(b => b.name.toLowerCase() == name.toLowerCase())) return toast('A branch with that name already exists'); const id = (name.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '') || 'branch') + '-' + Date.now().toString(36).slice(-4); const b = { id, name, city, address, phone: cleanText(val('bp')) || 'Not set', hours: cleanText(val('bh')) || 'Hours not set', cuisine: cleanText(val('bcu')) || 'Maharashtrian', capacity: Math.max(1, +val('bcap') || 60), parking: val('bpark') || 'Not set', status: val('bstatus') || 'Open' }; BRANCHES.push(b); S.tablesByBranch[id] = seedTables(); lg('Branch added: ' + name); toast(name + ' added'); S.anim = 0; rd() }
+        function editBranch(id) { const b = branch(id); S.editBranchId = id; S.anim = 0; rd(); for (const [key, value] of Object.entries({ bn: b.name, bc: b.city, ba: b.address, bp: b.phone, bh: b.hours, bcu: b.cuisine, bcap: b.capacity, bpark: b.parking, bstatus: b.status })) { const e = $('#' + key); if (e) e.value = value } $('#bn')?.focus() }
+        function saveBranch() { const b = BRANCHES.find(x => x.id == S.editBranchId); if (!b) return; const name = cleanText(val('bn')), city = cleanText(val('bc')); if (!name || !city) return toast('Enter a branch name and city'); if (BRANCHES.some(x => x.id != b.id && x.name.toLowerCase() == name.toLowerCase())) return toast('A branch with that name already exists'); Object.assign(b, { name, city, address: cleanText(val('ba')) || `${name}, ${city}, Maharashtra`, phone: cleanText(val('bp')) || 'Not set', hours: cleanText(val('bh')) || 'Hours not set', cuisine: cleanText(val('bcu')) || 'Maharashtrian', capacity: Math.max(1, +val('bcap') || 60), parking: val('bpark') || 'Not set', status: val('bstatus') || 'Open' }); lg('Branch updated: ' + name); S.editBranchId = null; toast('Branch details saved'); rd() }
+        function cancelBranchEdit() { S.editBranchId = null; rd() }
+        function removeBranch(id) { if (BRANCHES.length <= 1) return toast('Keep at least one branch active'); const b = BRANCHES.find(x => x.id == id); if (!b) return; if (!confirm(`Remove ${b.name} and its sample branch orders, bookings and table data?`)) return; BRANCHES.splice(BRANCHES.indexOf(b), 1); delete S.tablesByBranch[id]; S.orders = S.orders.filter(o => (o.branchId || 'handewadi') != id); S.res = S.res.filter(r => (r.branchId || 'handewadi') != id); S.pays = S.pays.filter(p => (p.branchId || 'handewadi') != id); if (S.branchId == id) { S.branchId = BRANCHES[0].id; S.myTb = null; S.myRes = null; S.cart = {} } S.editBranchId = null; lg('Branch removed: ' + b.name); toast(b.name + ' removed'); rd() }
+        PG.admin_branches = () => { const editing = BRANCHES.find(b => b.id == S.editBranchId), fields = editing || {}; return `<div class="card" style="margin-bottom:14px"><div class="row sp"><div><h2 style="margin:0">Branch manager 🏬</h2><div class="mut">Add, update, view and remove restaurant locations. Initial locations and contact details are fictional prototype data.</div></div><span class="tag y">${BRANCHES.length} locations · ${BRANCHES.filter(b => b.status == 'Open').length} open</span></div></div><div class="g g3"><div class="card"><h3>${editing ? 'Edit branch details' : 'Add a branch'}</h3><div class="g" style="grid-template-columns:repeat(auto-fit,minmax(180px,1fr))"><label>Branch name<input id="bn" placeholder="e.g. Viman Nagar" value="${esc(fields.name || '')}" style="width:100%"></label><label>City<input id="bc" value="${esc(fields.city || 'Pune')}" style="width:100%"></label><label>Full address<input id="ba" placeholder="Street, area, city" value="${esc(fields.address || '')}" style="width:100%"></label><label>Phone<input id="bp" placeholder="+91 …" value="${esc(fields.phone || '')}" style="width:100%"></label><label>Opening hours<input id="bh" placeholder="11:00 AM – 11:00 PM" value="${esc(fields.hours || '')}" style="width:100%"></label><label>Cuisine<input id="bcu" value="${esc(fields.cuisine || 'Maharashtrian · Non-veg & Veg')}" style="width:100%"></label><label>Seating capacity<input id="bcap" type="number" min="1" value="${fields.capacity || 60}" style="width:100%"></label><label>Parking<select id="bpark" style="width:100%">${['Available', 'Limited', 'Not available', 'Not set'].map(x => `<option ${fields.parking == x ? 'selected' : ''}>${x}</option>`).join('')}</select></label><label>Operating status<select id="bstatus" style="width:100%">${['Open', 'Temporarily closed'].map(x => `<option ${fields.status == x ? 'selected' : ''}>${x}</option>`).join('')}</select></label></div><div class="row" style="margin-top:12px"><button class="b t" onclick="${editing ? 'saveBranch()' : 'addBranch()'}">${editing ? 'Save branch' : 'Add branch'}</button>${editing ? '<button class="b w" onclick="cancelBranchEdit()">Cancel edit</button>' : ''}</div></div>${C('Branch directory', TB(['Location', 'Address', 'Contact', 'Hours', 'Cuisine', 'Seats', 'Parking', 'Status', 'Actions'], BRANCHES.map(b => [`<b>${esc(b.name)}</b><br>${esc(b.city)}`, esc(b.address), esc(b.phone), esc(b.hours), esc(b.cuisine), b.capacity, esc(b.parking), `<span class="tag ${b.status == 'Open' ? 'g1' : 'r'}">${esc(b.status)}</span>`, `<button class="b s" onclick="editBranch('${b.id}')">Edit</button> <button class="b s w" onclick="removeBranch('${b.id}')">Remove</button>`])), '')}</div><p class="mut" style="margin-top:12px">Removing a location also removes its prototype-only orders, bookings, payments and table state. At least one branch must remain.</p>` };
+        PG.admin_dash = () => { const m = allBranchMetrics(), busy = BRANCHES.reduce((a, b) => a + (S.tablesByBranch[b.id] || []).filter(t => t.st == 'Busy').length, 0), tables = BRANCHES.reduce((a, b) => a + (S.tablesByBranch[b.id] || []).length, 0); return `<div class="card" style="margin-bottom:12px"><b>All-branch view</b> · ${BRANCHES.length} Pune locations · sample prototype figures</div><div class="g">${K('Sample revenue', rs(m.revenue), '💰')}${K('Sample orders', m.orders, '🧾')}${K('Sample bookings', m.bookings, '📅')}${K('Busy tables', busy + '/' + tables, '🪑')}${K('Average rating', (BRANCHES.reduce((a, b) => a + branchMetrics(b).rating, 0) / BRANCHES.length).toFixed(1), '⭐')}${K('Temporarily closed', BRANCHES.filter(b => b.status != 'Open').length, '🔒')}</div><div class="g g3" style="margin-top:14px">${C('Revenue by location · sample', BR(BRANCHES.map(b => [b.name, branchMetrics(b).revenue])))}${C('All-branch revenue trend · sample', SP([...S.rev7, Math.max(rev(), 1)]))}${C('Live activity', S.logs.slice(0, 6).map(l => `<div class="mut">${esc(l)}</div>`).join(''))}</div><button class="b t" style="margin-top:14px" onclick="go('ana')">Open all-branch analytics</button>` };
+        PG.admin_book = () => C('Bookings', TB(['ID', 'Branch', 'Guest', 'Slot', 'Party', 'Status', ''], S.res.map(r => [r.id, esc(branch(r.branchId || 'handewadi').name), esc(r.who), r.slot, r.g, r.st, r.st == 'Booked' ? `<button class="b s w" onclick="S.res.find(x=>x.id=='${r.id}').st='Cancelled';lg('${r.id} cancelled by admin');rd()">Cancel</button> <button class="b s" onclick="S.res.find(x=>x.id=='${r.id}').st='No-show';lg('${r.id} no-show');rd()">No-show</button>` : ''])));
+        PG.admin_menu = () => `<div class="g g3">${C('Add a dish ➕', `<div class="row"><input id="ae" placeholder="Emoji" style="width:70px"><input id="an" placeholder="Name"><input id="ap" type="number" placeholder="Price" style="width:90px"><input id="ar" type="number" placeholder="Prep min" style="width:90px"><label><input type="checkbox" id="av"> Veg</label><button class="b t" onclick="if(!val('an'))return;S.menu.push({id:'m'+Date.now(),e:val('ae')||'🍽️',n:esc(val('an')),cat:'New',v:$('#av').checked?1:0,p:+val('ap')||100,pr:+val('ar')||15,d:'Fresh from the kitchen',av:1,rt:'4.5',sold:0});lg('Dish added');rd()">Add</button></div>`)}${C('Menu manager', TB(['Dish', 'Price', 'Prep', 'On', ''], S.menu.map(m => [m.e + ' ' + m.n, `<input type="number" value="${m.p}" style="width:80px" onchange="mi('${m.id}').p=+this.value">`, `<input type="number" value="${m.pr}" style="width:60px" onchange="mi('${m.id}').pr=+this.value">`, `<input type="checkbox" ${m.av ? 'checked' : ''} onchange="mi('${m.id}').av=this.checked?1:0">`, `<button class="b s w" onclick="S.menu=S.menu.filter(x=>x.id!='${m.id}');rd()">Delete</button>`])), '')}</div>`;
+        PG.admin_team = () => `<div class="g g3">${C('Team 👥', TB(['Name', 'Role', 'Shift', 'In', ''], S.staff.map((s, i) => [s.n, s.r, s.sh, `<input type="checkbox" ${s.in ? 'checked' : ''} onchange="S.staff[${i}].in=this.checked?1:0">`, `<button class="b s w" onclick="S.staff.splice(${i},1);rd()">Remove</button>`])))}${C('Hire ➕', `<div class="row"><input id="sn" placeholder="Name"><select id="sr">${['Waiter', 'Reception', 'Chef', 'Cleaner'].map(r => `<option>${r}</option>`).join('')}</select><input id="ss" placeholder="Shift" value="11:00-19:00"><button class="b t" onclick="S.staff.push({n:esc(val('sn')||'New hire'),r:val('sr'),sh:val('ss'),in:0});lg('Staff added');rd()">Add</button></div>`)}</div>`;
+        PG.admin_inv = () => C('Inventory 🥬', TB(['Item', 'Stock', 'Min', 'Status', ''], S.inv.map((x, i) => [x[0], `<input type="number" value="${x[1]}" style="width:80px" onchange="S.inv[${i}][1]=+this.value;rd()"> ${x[2]}`, x[3], x[1] < x[3] ? '<span class="tag r">Low</span>' : '<span class="tag g1">OK</span>', `<button class="b s" onclick="lg('PO raised: ${x[0]}');toast('Purchase order sent')">Order</button>`])));
+        PG.admin_offers = () => `<div class="g g3">${C('New coupon 🏷️', `<div class="row"><input id="oc" placeholder="CODE" style="width:100px"><input id="od" placeholder="Description"><select id="ot"><option value="p">% off</option><option value="f">₹ off</option></select><input id="ov" type="number" placeholder="Value" style="width:80px"><input id="om" type="number" placeholder="Min bill" style="width:90px"><button class="b t" onclick="if(!val('oc'))return;S.cp.push({c:val('oc').toUpperCase(),d:esc(val('od')),t:val('ot'),v:+val('ov')||10,min:+val('om')||0,on:1});lg('Coupon created');rd()">Create</button></div>`)}${C('Active coupons', S.cp.map((c, i) => `<div class="row sp"><span><b>${c.c}</b> ${c.d}</span><input type="checkbox" ${c.on ? 'checked' : ''} onchange="S.cp[${i}].on=this.checked?1:0"></div>`).join(''))}</div>`;
+        PG.admin_revs = () => C('Reviews 💬', S.rv.map((r, i) => `<div style="margin-bottom:12px"><b>${esc(r.n)}</b> ${'⭐'.repeat(r.s)} ${r.hide ? '<span class="tag">Hidden</span>' : ''}<div>${r.m}</div><div class="row"><input id="rp${i}" placeholder="Reply" value="${esc(r.r)}"><button class="b s" onclick="S.rv[${i}].r=val('rp${i}');toast('Reply posted')">Reply</button><button class="b s w" onclick="S.rv[${i}].hide=!S.rv[${i}].hide;rd()">${r.hide ? 'Show' : 'Hide'}</button></div></div>`).join(''));
+        PG.admin_crm = () => C('Customers 🧑‍🤝‍🧑', TB(['Name', 'Visits', 'Spend', 'Tier', ''], [...S.cust, [S.name, mine().length, S.pays.reduce((a, p) => a + p.amt, 0)]].map(c => [esc(c[0]), c[1], rs(c[2]), c[2] > 5000 ? 'Gold' : c[2] > 2500 ? 'Silver' : 'Bronze', `<button class="b s" onclick="nt('cust','Special offer from Shauryawada: use WADA20');toast('Offer sent')">Send offer</button>`])));
+        PG.admin_ana = () => { const metrics = BRANCHES.map(b => ({ b, ...branchMetrics(b) })), tot = allBranchMetrics(), rating = metrics.reduce((a, x) => a + x.rating, 0) / Math.max(1, metrics.length); return `<div class="card" style="margin-bottom:12px"><b>Central business intelligence</b><div class="mut">All active branches · monthly figures · fictional sample data for the prototype. Live demo orders, bookings and payments add to their branch totals.</div></div><div class="g">${K('Combined monthly revenue', rs(tot.revenue), '💰')}${K('Combined orders', tot.orders.toLocaleString('en-IN'), '🧾')}${K('Combined bookings', tot.bookings.toLocaleString('en-IN'), '📅')}${K('Average branch rating', rating.toFixed(1) + ' / 5', '⭐')}${K('Open locations', BRANCHES.filter(b => b.status == 'Open').length, '🏬')}</div><div class="g g3" style="margin-top:14px">${C('Revenue by branch', BR(metrics.map(x => [x.b.name, x.revenue])))}${C('Orders by branch', BR(metrics.map(x => [x.b.name, x.orders])))}${C('Bookings by branch', BR(metrics.map(x => [x.b.name, x.bookings])))}</div><div style="margin-top:14px">${C('Branch performance comparison', TB(['Branch', 'Revenue', 'Orders', 'Bookings', 'Avg. order', 'Rating', 'Capacity', 'Busy tables'], metrics.sort((a, b) => b.revenue - a.revenue).map(x => [`<b>${esc(x.b.name)}</b>`, rs(x.revenue), x.orders.toLocaleString('en-IN'), x.bookings.toLocaleString('en-IN'), rs(x.revenue / Math.max(1, x.orders)), `⭐ ${x.rating.toFixed(1)}`, x.b.capacity, `${(S.tablesByBranch[x.b.id] || []).filter(t => t.st == 'Busy').length}/${(S.tablesByBranch[x.b.id] || []).length}`])), '')}</div><div class="g g3" style="margin-top:14px">${C('Popular dishes · sample', BR([...S.menu].sort((a, b) => b.sold - a.sold).slice(0, 6).map(m => [m.n, m.sold])))}${C('Peak hours · sample', BR([['12:00', 8], ['13:00', 22], ['14:00', 14], ['19:00', 19], ['20:00', 26], ['21:00', 11]]))}${C('Sales by category · sample', BR(Object.entries(S.menu.reduce((a, m) => (a[m.cat] = (a[m.cat] || 0) + m.sold, a), {}))))}</div>` };
+        PG.admin_set = () => C('Settings ⚙️', [['gst', 'GST %'], ['adv', 'Advance %'], ['grace', 'Grace period (min)']].map(([k, l]) => `<div class="row sp" style="margin:8px 0"><span>${l}</span><input type="number" value="${S.set[k]}" style="width:90px" onchange="S.set['${k}']=+this.value;lg('${l} set to '+this.value)"></div>`).join('') + `<div class="row sp"><span>Current operational branch</span><b>${esc(branch(S.branchId).name)}</b></div><button class="b t" onclick="go('branches')">Manage locations</button>`);
+        PG.admin_audit = () => C('Audit log 🧾', S.logs.map(l => `<div class="mut">${l}</div>`).join(''));
+        let io; function reveal() { io && io.disconnect(); io = new IntersectionObserver(es => es.forEach(e => e.isIntersecting && e.target.classList.add('in')), { threshold: .1 }); document.querySelectorAll('.rv').forEach(e => io.observe(e)) }
+        function rd() { const y = scrollY, v = S.view; $('#app').innerHTML = v == 'land' ? land() : v == 'login' ? login() : v == 'load' ? load() : app(); if (v == 'land') reveal(); if (v == 'app') { S.anim = 0 } if (v != 'land' && v != 'app') scrollTo(0, 0); else scrollTo(0, y) }
+        setInterval(() => { if (S.view == 'app' && S.role == 'chef' && S.nav == 'board') rd() }, 30000); rd();
+    </script>
+</body>
+
+</html>
